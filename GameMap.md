@@ -1,13 +1,11 @@
 - **Package**: `jsclub.codefest.sdk.model`
 
-- **Mô tả**: Class chứa các method sử dụng để tạo người chơi cũng như kết nối với Server thi đấu.
+- **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
 ## **Constructor**:
 ```java
-Hero(String playerID, String gameID)
+public GameMap()
 ```
-- **playerID**: ID của người chơi.
-- **gameID**: ID của game muốn tham gia.
 
 ## **Methods**:
 
@@ -37,3 +35,12 @@ Element getElementByIndex(int x, int y)
   - `y`: vị trí y
 - **Trả về**: 
   - `Element`: trả về Element ở vị trí truyền vào
+
+### **4. getAllGun**
+```java
+List<Weapon> getAllGun()
+```
+- **Mô tả**: Lấy thông tin tất cả `Weapon` loại `Gun` trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Weapon>`: trả về tất cả `Weapon` loại `Gun` trên bản đồ 
