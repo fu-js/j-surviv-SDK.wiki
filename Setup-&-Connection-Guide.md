@@ -3,6 +3,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để conne
 ***
 ## Bước 1: Set up phần mềm
 - Download Intellij Community: [Download Intellij](https://www.jetbrains.com/idea/download/?section=windows)
+
 ![Screenshot 2024-08-23 112420](https://github.com/user-attachments/assets/c8d12d4e-854b-41ad-bea3-a067b98ada6d)
 
 - Download file Codefest2024.jar : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v1.0)
