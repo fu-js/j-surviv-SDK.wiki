@@ -38,13 +38,23 @@ Kết nối người chơi đến Server.\
 
 ### getPlayerID
 ```
-void start(String serverUrl)
+String getPlayerID()
 ```
-Trả ra thông tin của người chơi\
+Trả ra ID của người chơi\
 **Parram:**
 - `none` \
 **Return:**
 - `playerName`
+
+### getGameID
+```
+String getGameID()
+```
+Trả ra ID của game\
+**Parram:**
+- `none` \
+**Return:**
+- `gameID`
 
 
 
