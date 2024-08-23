@@ -36,6 +36,15 @@ Kết nối người chơi đến Server.\
 **Return:**
 - `none`
 
+### getPlayerID
+```
+void start(String serverUrl)
+```
+Trả ra thông tin của người chơi\
+**Parram:**
+- `none`
+**Return:**
+- `playerName`
 
 
 
