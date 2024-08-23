@@ -1,4 +1,29 @@
-# API Specification
 Tài liệu này liệt kê tổng quan về tất cả các class và method được sử dụng trong Codefest SDK.
+
+## Hero
+**Package**: `jsclub.codefest.sdk.model`\
+**Mô tả**: Class chứa các method sử dụng để tạo người chơi cũng như kết nối với Server thi đấu.\
+**Constructor**: 
+```
+Hero(String playerID, String gameID)
+```
+- `playerID`: ID của người chơi.
+- `gameID`: ID của game muốn Join.
+
+
+**Methods**: 
+### connectToServer
+```
+Boolean connectToServer(String serverUrl)
+```
+Kết nối người chơi đến Server.\
+**Parram:**
+- `serverUrl`: Url của server muốn kết nối đến.
+**Return:**
+- `true`: Nếu kết nối thành công.
+- `false`: Nếu kết nối thất bại.
+
+
+
 
 
