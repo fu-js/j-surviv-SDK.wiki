@@ -176,12 +176,18 @@ List<Bullet> getListBullets()
 - **Tham số**: Không có
 - **Trả về**: Danh sách các thông tin vật phẩm đạn
 
-#### **20. getCurrentPlayer**
+#### **20. getOtherPlayerInfo**
 ```java
-Player getCurrentPlayer()
+List<Player> getOtherPlayerInfo()
 ```
 - **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của các người chơi khác trên map
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các người chơi khác
 
-
+#### **21. getCurrentPlayer**
+```java
+Player getCurrentPlayer()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra thông tin của người chơi hiện tại
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin của người chơi hiện tại.
