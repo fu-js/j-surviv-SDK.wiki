@@ -11,13 +11,12 @@ Hero(String playerID, String gameID)
 
 ## **Methods**:
 
-### **1. connectToServer**
+### **1. updateOnInitMap**
 ```java
 Boolean connectToServer(String serverUrl)
 ```
-- **Mô tả**: Kết nối người chơi đến Server.
+- **Mô tả**: Khởi tạo map.
 - **Tham số**:
-  - `serverUrl`: URL của server muốn kết nối đến.
+  - `Object arg`: URL của server muốn kết nối đến.
 - **Trả về**:
-  - `true`: Nếu kết nối thành công.
-  - `false`: Nếu kết nối thất bại.
+  - Không
