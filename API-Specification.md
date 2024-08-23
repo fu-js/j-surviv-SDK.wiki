@@ -70,3 +70,12 @@ void setOnMapUpdate(Emitter.Listener onMapUpdate)
 - **Tham số**:
   - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
 - **Trả về**: Không có
+
+#### **7. getInventory**
+```java
+Inventory getInventory()
+```
+- **Mô tả**: Lấy thông tin về danh sách vũ khí của người dùng
+- **Tham số**: Không có
+- **Trả về**:
+  - `Inventory`: Danh sách vũ khí của người dùng
