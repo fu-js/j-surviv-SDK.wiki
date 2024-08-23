@@ -42,7 +42,7 @@ void start(String serverUrl)
 ```
 Trả ra thông tin của người chơi\
 **Parram:**
-- `none`
+- `none` \
 **Return:**
 - `playerName`
 
