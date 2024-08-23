@@ -1,4 +1,3 @@
-## **Hero**
 
 - **Package**: `jsclub.codefest.sdk.model`
 
