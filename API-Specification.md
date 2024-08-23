@@ -18,7 +18,7 @@ Boolean connectToServer(String serverUrl)
 ```
 Kết nối người chơi đến Server.\
 **Parram:**
-- `serverUrl`: Url của server muốn kết nối đến.
+- `serverUrl`: Url của server muốn kết nối đến. \
 **Return:**
 - `true`: Nếu kết nối thành công.
 - `false`: Nếu kết nối thất bại.
