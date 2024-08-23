@@ -79,3 +79,11 @@ Inventory getInventory()
 - **Tham số**: Không có
 - **Trả về**:
   - `Inventory`: Danh sách vũ khí của người dùng
+
+#### **8. move**
+```java
+void move(String move)
+```
+- **Mô tả**: Hàm giúp người dùng di chuyển
+- **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
+- **Trả về**: Không có
