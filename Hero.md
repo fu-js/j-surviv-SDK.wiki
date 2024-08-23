@@ -3,16 +3,16 @@
 
 - **Mô tả**: Class chứa các method sử dụng để tạo người chơi cũng như kết nối với Server thi đấu.
 
-### **Constructor**:
+## **Constructor**:
 ```java
 Hero(String playerID, String gameID)
 ```
 - **playerID**: ID của người chơi.
 - **gameID**: ID của game muốn tham gia.
 
-### **Methods**:
+## **Methods**:
 
-#### **1. connectToServer**
+### **1. connectToServer**
 ```java
 Boolean connectToServer(String serverUrl)
 ```
@@ -23,7 +23,7 @@ Boolean connectToServer(String serverUrl)
   - `true`: Nếu kết nối thành công.
   - `false`: Nếu kết nối thất bại.
 
-#### **2. start**
+### **2. start**
 ```java
 void start(String serverUrl)
 ```
@@ -32,7 +32,7 @@ void start(String serverUrl)
   - `serverUrl`: URL của server muốn kết nối đến.
 - **Trả về**: Không có.
 
-#### **3. getPlayerName**
+### **3. getPlayerName**
 ```java
 String getPlayerName()
 ```
@@ -40,7 +40,7 @@ String getPlayerName()
 - **Tham số**: Không có.
 - **Trả về**: `playerName` - Tên của người chơi.
 
-#### **4. getGameID**
+### **4. getGameID**
 ```java
 String getGameID()
 ```
@@ -48,7 +48,7 @@ String getGameID()
 - **Tham số**: Không có.
 - **Trả về**: `gameID` - ID của game.
 
-#### **5. getGameMap**
+### **5. getGameMap**
 ```java
 GameMap getGameMap()
 ```
@@ -56,7 +56,7 @@ GameMap getGameMap()
 - **Tham số**: Không có.
 - **Trả về**: `gameMap` - Thông tin của game.
 
-#### **6. setOnMapUpdate**
+### **6. setOnMapUpdate**
 ```java
 void setOnMapUpdate(Emitter.Listener onMapUpdate)
 ```
@@ -65,7 +65,7 @@ void setOnMapUpdate(Emitter.Listener onMapUpdate)
   - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
 - **Trả về**: Không có
 
-#### **7. getInventory**
+### **7. getInventory**
 ```java
 Inventory getInventory()
 ```
@@ -74,7 +74,7 @@ Inventory getInventory()
 - **Trả về**:
   - `Inventory`: Danh sách vũ khí của người dùng
 
-#### **8. move**
+### **8. move**
 ```java
 void move(String move)
 ```
@@ -82,7 +82,7 @@ void move(String move)
 - **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
 - **Trả về**: Không có
 
-#### **9. shoot**
+### **9. shoot**
 ```java
 void shoot(String direction)
 ```
@@ -90,7 +90,7 @@ void shoot(String direction)
 - **Tham số**: `direction`: Hướng sẽ bắn
 - **Trả về**: Không có
 
-#### **10. attack**
+### **10. attack**
 ```java
 void attack(String direction)
 ```
@@ -98,7 +98,7 @@ void attack(String direction)
 - **Tham số**: `direction`: Hướng đánh
 - **Trả về**: Không có
 
-#### **11. throwItem**
+### **11. throwItem**
 ```java
 void throwItem(String direction)
 ```
@@ -106,7 +106,7 @@ void throwItem(String direction)
 - **Tham số**: `direction`: Bỏ đồ theo hướng
 - **Trả về**: Không có
 
-#### **12. pickupItem**
+### **12. pickupItem**
 ```java
 void pickupItem()
 ```
@@ -114,7 +114,7 @@ void pickupItem()
 - **Tham số**: Không có
 - **Trả về**: Không có
 
-#### **13. useItem**
+### **13. useItem**
 ```java
 void useItem(String itemId)
 ```
@@ -122,7 +122,7 @@ void useItem(String itemId)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
-#### **14. revokeItem**
+### **14. revokeItem**
 ```java
 void revokeItem(String itemId)
 ```
@@ -130,7 +130,7 @@ void revokeItem(String itemId)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
-#### **15. getListChests**
+### **15. getListChests**
 ```java
 List<Obstacle> getListChests()
 ```
@@ -138,7 +138,7 @@ List<Obstacle> getListChests()
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các rương đồ
 
-#### **16. getListWeapons**
+### **16. getListWeapons**
 ```java
 List<Weapon> getListWeapons()
 ```
@@ -146,7 +146,7 @@ List<Weapon> getListWeapons()
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các vũ khí
 
-#### **17. getListHealingItems**
+### **17. getListHealingItems**
 ```java
 List<getListHealingItems> getListHealingItems()
 ```
@@ -154,7 +154,7 @@ List<getListHealingItems> getListHealingItems()
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các vật phẩm hồi máu
 
-#### **18. getListArmors**
+### **18. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
@@ -162,7 +162,7 @@ List<Armor> getListArmors()
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các vật phẩm giáp.
 
-#### **19. getListBullets**
+### **19. getListBullets**
 ```java
 List<Bullet> getListBullets()
 ```
@@ -170,7 +170,7 @@ List<Bullet> getListBullets()
 - **Tham số**: Không có
 - **Trả về**: Danh sách các thông tin vật phẩm đạn
 
-#### **20. getOtherPlayerInfo**
+### **20. getOtherPlayerInfo**
 ```java
 List<Player> getOtherPlayerInfo()
 ```
@@ -178,7 +178,7 @@ List<Player> getOtherPlayerInfo()
 - **Tham số**: Không có
 - **Trả về**: Danh sách thông tin các người chơi khác
 
-#### **21. getCurrentPlayer**
+### **21. getCurrentPlayer**
 ```java
 Player getCurrentPlayer()
 ```
