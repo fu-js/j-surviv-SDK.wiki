@@ -4,7 +4,7 @@
 
 ## **Constructor**:
 ```java
-public GameMap()
+GameMap()
 ```
 
 ## **Methods**:
