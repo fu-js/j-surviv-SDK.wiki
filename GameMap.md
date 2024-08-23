@@ -34,7 +34,7 @@ Element getElementByIndex(int x, int y)
   - `x`: vị trí x
   - `y`: vị trí y
 - **Trả về**: 
-  - `Element`: trả về Element ở vị trí truyền vào
+  - `Element`: Element
 
 ### **4. getAllGun**
 ```java
@@ -43,4 +43,4 @@ List<Weapon> getAllGun()
 - **Mô tả**: Lấy thông tin tất cả `Weapon` loại `Gun` trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<Weapon>`: trả về tất cả `Weapon` loại `Gun` trên bản đồ 
+  - `List<Weapon>`: danh sách `Weapon` loại `Gun` 
