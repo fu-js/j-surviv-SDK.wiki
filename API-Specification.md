@@ -61,3 +61,12 @@ GameMap getGameMap()
 - **Mô tả**: Trả về tất cả thông tin của game.
 - **Tham số**: Không có.
 - **Trả về**: `gameMap` - Thông tin của game.
+
+#### **6. setOnMapUpdate**
+```java
+void setOnMapUpdate(Emitter.Listener onMapUpdate)
+```
+- **Mô tả**: Bạn cần gọi đến hàm này để cập nhật game theo thời gian thực
+- **Tham số**:
+ - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
+- **Trả về**: Không có
