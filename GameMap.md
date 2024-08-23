@@ -17,6 +17,6 @@ void updateOnInitMap(Object arg)
 ```
 - **Mô tả**: Khởi tạo map.
 - **Tham số**:
-  - `arg`: URL của server muốn kết nối đến.
+  - `arg`
 - **Trả về**:
   - Không
