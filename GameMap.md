@@ -43,4 +43,4 @@ List<Weapon> getAllGun()
 - **Mô tả**: Lấy thông tin tất cả `Weapon` loại `Gun` trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<Weapon>`: danh sách `Weapon` loại `Gun` 
+  - `List<Weapon>`: Danh sách `Weapon` loại `Gun` 
