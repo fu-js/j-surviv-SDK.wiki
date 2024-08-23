@@ -18,7 +18,7 @@ Hero(String playerID, String gameID)
 
 ### **Methods**:
 
-#### **connectToServer**
+#### **1. connectToServer**
 ```java
 Boolean connectToServer(String serverUrl)
 ```
@@ -29,7 +29,7 @@ Boolean connectToServer(String serverUrl)
   - `true`: Nếu kết nối thành công.
   - `false`: Nếu kết nối thất bại.
 
-#### **start**
+#### **2. start**
 ```java
 void start(String serverUrl)
 ```
@@ -38,7 +38,7 @@ void start(String serverUrl)
   - `serverUrl`: URL của server muốn kết nối đến.
 - **Trả về**: Không có.
 
-#### **getPlayerName**
+#### **3. getPlayerName**
 ```java
 String getPlayerName()
 ```
@@ -46,7 +46,7 @@ String getPlayerName()
 - **Tham số**: Không có.
 - **Trả về**: `playerName` - Tên của người chơi.
 
-#### **getGameID**
+#### **4. getGameID**
 ```java
 String getGameID()
 ```
@@ -54,7 +54,7 @@ String getGameID()
 - **Tham số**: Không có.
 - **Trả về**: `gameID` - ID của game.
 
-#### **getGameMap**
+#### **5. getGameMap**
 ```java
 GameMap getGameMap()
 ```
