@@ -18,5 +18,12 @@ void updateOnInitMap(Object arg)
 - **Mô tả**: Khởi tạo map.
 - **Tham số**:
   - `arg`
-- **Trả về**:
-  - Không
+- **Trả về**: Không có
+### 2. updateOnUpdateMap
+```java
+void updateOnUpdateMap(Object arg)
+```
+- **Mô tả**: Cập nhật map.
+- **Tham số**:
+  - `arg`
+- **Trả về**: Không có
