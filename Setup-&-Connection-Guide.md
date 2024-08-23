@@ -1,4 +1,4 @@
-Tài liệu này mô tả các bước để thiết lập & chạy SDK để có thể connect vào game
+Tài liệu này mô tả các bước cài đặt game & chạy SDK để connect
 
 ***
 ## Bước 1:
