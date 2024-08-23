@@ -26,6 +26,16 @@ Kết nối người chơi đến Server.\
 - `false`: Nếu kết nối thất bại.
 
 
+### start
+```
+void start(String serverUrl)
+```
+Kết nối người chơi đến Server.\
+**Parram:**
+- `serverUrl`: Url của server muốn kết nối đến. \
+**Return:**
+- `none`
+
 
 
 
