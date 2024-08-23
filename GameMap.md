@@ -19,7 +19,7 @@ void updateOnInitMap(Object arg)
 - **Tham số**:
   - `arg`
 - **Trả về**: Không có
-### 2. updateOnUpdateMap
+### **2. updateOnUpdateMap**
 ```java
 void updateOnUpdateMap(Object arg)
 ```
@@ -27,3 +27,13 @@ void updateOnUpdateMap(Object arg)
 - **Tham số**:
   - `arg`
 - **Trả về**: Không có
+### **3. getElementByIndex**
+```java
+Element getElementByIndex(int x, int y)
+```
+- **Mô tả**: Lấy Element ở vị trí x, y được truyền vào.
+- **Tham số**:
+  - `x`: vị trí x
+  - `y`: vị trí y
+- **Trả về**: 
+  - `Element`: trả về Element ở vị trí truyền vào
