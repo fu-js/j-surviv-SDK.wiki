@@ -132,6 +132,56 @@ void useItem(String itemId)
 ```java
 void revokeItem(String itemId)
 ```
-- **Mô tả**: Hàm giúp người thu hồi item vào balo
+- **Mô tả**: Hàm giúp người chơi thu hồi item vào balo
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
+
+#### **15. getListChests**
+```java
+List<Obstacle> getListChests()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của các rương đồ trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin các rương đồ
+
+#### **16. getListWeapons**
+```java
+List<Weapon> getListWeapons()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của các vũ khí trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin các vũ khí
+
+#### **17. getListHealingItems**
+```java
+List<getListHealingItems> getListHealingItems()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của vật phẩm hồi máu trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin các vật phẩm hồi máu
+
+#### **18. getListArmors**
+```java
+List<Armor> getListArmors()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của vật phẩm giáp trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin các vật phẩm giáp.
+
+#### **19. getListBullets**
+```java
+List<Bullet> getListBullets()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin vị trí của vật phẩm đạn trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách các thông tin vật phẩm đạn
+
+#### **20. getCurrentPlayer**
+```java
+Player getCurrentPlayer()
+```
+- **Mô tả**: Hàm giúp người chơi lấy ra danh sách thông tin của các người chơi khác trên map
+- **Tham số**: Không có
+- **Trả về**: Danh sách thông tin các người chơi khác
+
+
