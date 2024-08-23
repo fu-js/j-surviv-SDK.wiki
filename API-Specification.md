@@ -87,3 +87,51 @@ void move(String move)
 - **Mô tả**: Hàm giúp người dùng di chuyển
 - **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
 - **Trả về**: Không có
+
+#### **9. shoot**
+```java
+void shoot(String direction)
+```
+- **Mô tả**: Hàm giúp người dùng bắn đạn
+- **Tham số**: `direction`: Hướng sẽ bắn
+- **Trả về**: Không có
+
+#### **10. attack**
+```java
+void attack(String direction)
+```
+- **Mô tả**: Hàm giúp người dùng tấn công cận chiến
+- **Tham số**: `direction`: Hướng đánh
+- **Trả về**: Không có
+
+#### **11. throwItem**
+```java
+void throwItem(String direction)
+```
+- **Mô tả**: Hàm giúp người bỏ đồ đang cầm trên tay
+- **Tham số**: `direction`: Bỏ đồ theo hướng
+- **Trả về**: Không có
+
+#### **12. pickupItem**
+```java
+void pickupItem()
+```
+- **Mô tả**: Hàm giúp người chơi nhặt đồ
+- **Tham số**: Không có
+- **Trả về**: Không có
+
+#### **13. useItem**
+```java
+void useItem(String itemId)
+```
+- **Mô tả**: Hàm giúp người chơi sử dụng item
+- **Tham số**: `itemId`: id của item
+- **Trả về**: Không có
+
+#### **14. revokeItem**
+```java
+void revokeItem(String itemId)
+```
+- **Mô tả**: Hàm giúp người thu hồi item vào balo
+- **Tham số**: `itemId`: id của item
+- **Trả về**: Không có
