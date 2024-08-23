@@ -36,11 +36,11 @@ Kết nối người chơi đến Server.\
 **Return:**
 - `none`
 
-### getPlayerID
+### getPlayerName
 ```
-String getPlayerID()
+String getPlayerName()
 ```
-Trả ra ID của người chơi\
+Trả ra tên của người chơi\
 **Parram:**
 - `none` \
 **Return:**
@@ -57,4 +57,12 @@ Trả ra ID của game\
 - `gameID`
 
 
-
+### getGameMap()
+```
+GameMap getGameMap()
+```
+Trả ra tất cả thông tin của game\
+**Parram:**
+- `none` \
+**Return:**
+- `gameMap`
