@@ -2,7 +2,9 @@ Tài liệu này liệt kê tổng quan về tất cả các class và method đ
 
 ## Hero
 **Package**: `jsclub.codefest.sdk.model`\
+\
 **Mô tả**: Class chứa các method sử dụng để tạo người chơi cũng như kết nối với Server thi đấu.\
+\
 **Constructor**: 
 ```
 Hero(String playerID, String gameID)
@@ -10,7 +12,7 @@ Hero(String playerID, String gameID)
 - `playerID`: ID của người chơi.
 - `gameID`: ID của game muốn Join.
 
-
+\
 **Methods**: 
 ### connectToServer
 ```
