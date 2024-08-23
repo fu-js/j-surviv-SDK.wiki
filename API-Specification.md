@@ -68,5 +68,5 @@ void setOnMapUpdate(Emitter.Listener onMapUpdate)
 ```
 - **Mô tả**: Bạn cần gọi đến hàm này để cập nhật game theo thời gian thực
 - **Tham số**:
- - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
+  - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
 - **Trả về**: Không có
