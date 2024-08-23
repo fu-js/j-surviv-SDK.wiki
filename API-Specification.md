@@ -1,4 +1,4 @@
-Tài liệu này liệt kê tổng quan về tất cả các class và method được sử dụng trong Codefest SDK.
+Tài liệu này liệt kê tổng quan về tất cả các class và method được sử dụng trong bộ SDK của Codefest 2024.
 
 ## Hero
 **Package**: `jsclub.codefest.sdk.model`\
