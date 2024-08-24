@@ -36,7 +36,7 @@ Element getElementByIndex(int x, int y)
 - **Trả về**: 
   - `Element`: Element
 
-### **4. getAllGun / getAllMelee / getAllThrowable **
+### **4. getAllGun / getAllMelee / getAllThrowable**
 ```java
 List<Weapon> getAllGun()
 List<Weapon> getAllMelee()
