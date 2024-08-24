@@ -5,8 +5,14 @@
 Inventory()
 ```
 ## Method:
-### 1. getGun
-**Mô tả**: Lấy thông tin súng trong kho đồ
+### **1. getGun**
+```java
+Weapon getGun()
+```
+- **Mô tả**: Lấy thông tin vũ khí tầm xa trong kho đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+`Weapon`: vũ khí
  
 # **Element**
 # **Weapon**
