@@ -150,3 +150,42 @@ boolean getIsAlive()
 - **Trả về**:
   - `true`: còn sống
   - `false`: đã chết
+
+# Enemy
+### **1. getDamage**
+```java
+int getDamage()
+```
+- **Mô tả**: Lấy ra sát thương của kẻ thù.
+
+# Armor
+### **1. getPoint**
+```java
+int getPoint()
+```
+- **Mô tả**: Lấy ra số điểm nhận được khi nhặt trang bị
+
+### **2. getDamageReduce**
+```java
+int getDamageReduce()
+```
+- **Mô tả**: Lấy ra phần trăm giảm sát thương của trang bị
+
+# HealingItem
+### **1. getHealingHP**
+```java
+int getHealingHP()
+```
+- **Mô tả**: Lấy ra số máu được hồi trong 1 khoảng thời gian
+
+### **2. getUsageTime**
+```java
+int getUsageTime()
+```
+- **Mô tả**: Lấy ra thời gian hiệu lực
+
+### **3. getPoint**
+```java
+int getPoint()
+```
+- **Mô tả**: Lấy ra số điểm nhận được khi nhặt vật phẩm.
