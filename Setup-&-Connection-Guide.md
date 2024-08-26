@@ -6,7 +6,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để conne
 
 ![Screenshot 2024-08-23 112420](https://github.com/user-attachments/assets/c8d12d4e-854b-41ad-bea3-a067b98ada6d)
 
-- Download file Codefest2024.jar : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v1.0)
+- Download file Codefest2024.jar (là một file java chứa các thư viện có sẵn để hỗ trợ cho người chơi code) : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v1.0)
 ## Bước 2: Tạo Project
 - Mở Intellij vừa dược tải về, chọn New Project
 
@@ -96,4 +96,40 @@ private static final String GAME_ID = "131542";
 
 ![Screenshot 2024-08-23 123419](https://github.com/user-attachments/assets/f893bc5b-6ba1-4964-8fbe-cad16544adfd)
 
+## Bước 5: Chạy thử bot
+- Như bạn đã biết đoạn code ở bước 4 để kết nối vào game
 
+```java
+import io.socket.emitter.Emitter;
+import jsclub.codefest2024.sdk.Hero;
+import jsclub.codefest2024.sdk.algorithm.ShortestPath;
+import jsclub.codefest2024.sdk.model.GameMap;
+import jsclub.codefest2024.sdk.model.players.Player;
+import jsclub.codefest2024.sdk.model.weapon.Weapon;
+
+import java.io.IOException;
+
+
+public class Main {
+   private static final String SERVER_URL = "https://cf-server.jsclub.dev";
+   private static final String GAME_ID = "131542";
+   private static final String PLAYER_NAME = "ptd";
+
+   public static void main(String[] args) throws IOException {
+       Hero hero = new Hero(GAME_ID, PLAYER_NAME);
+
+       Emitter.Listener onMapUpdate = new Emitter.Listener() {
+           @Override
+           public void call(Object... args) {
+               GameMap gameMap = hero.getGameMap();
+               gameMap.updateOnUpdateMap(args[0]);
+               Player player = gameMap.getCurrentPlayer();
+           }
+       };
+
+       hero.setOnMapUpdate(onMapUpdate);
+       hero.start(SERVER_URL);
+   }
+}
+
+```
