@@ -6,5 +6,14 @@
 
 💥 JS Club tạo ra sân chơi này không chỉ kích thích tư duy sáng tạo của bạn, mà còn là nơi giúp bạn có thể sống lại với ký ức tuổi thơ hồn nhiên và náo nhiệt. Hãy nhanh tay đăng ký tham gia để tiến vào thế giới lập trình vô cùng thú vị của 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟒 nhé!
 
-*  [Getting-Started](https://github.com/fu-js/j-surviv-SDK/wiki/Getting-Started)
-*  [API-Specification](./API-Specification)
+**Codefest 2024 - SDK là SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2024**
+
+**Các chức năng chính:**
+
+* Kết nối với Server thi đấu.
+* Cung cấp các util xử lý dữ liệu.
+* Cũng cấp thuật toán tìm đường (A* Search).
+ 
+**Tài liệu:**
+*  [Getting-Started](https://github.com/fu-js/j-surviv-SDK/wiki/Getting-Started) - Hướng dẫn cài đặt và connect.
+*  [API-Specification](./API-Specification) - Tài liệu đặc tả các method SDK cung cấp.
