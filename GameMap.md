@@ -2,7 +2,6 @@
 
 - **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
-## **Methods**:
 
 ### **1. updateOnInitMap**
 ```java
