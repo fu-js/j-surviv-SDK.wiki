@@ -1,6 +1,6 @@
-<---[Home](https://github.com/fu-js/j-surviv-SDK/wiki)
+<---[Home](https://github.com/fu-js/j-surviv-SDK/wiki/Codefest-2024-‐-SDK)
 
-Tài liệu này mô tả các bước cài đặt game & chạy SDK để connect
+Tài liệu này mô tả các bước cài đặt game & chạy SDK để connect.
 
 ## Bước 1: Set up phần mềm
 - Download Intellij Community: [Download Intellij](https://www.jetbrains.com/idea/download/?section=windows)
