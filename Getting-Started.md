@@ -67,7 +67,6 @@ public class Main {
            public void call(Object... args) {
                GameMap gameMap = hero.getGameMap();
                gameMap.updateOnUpdateMap(args[0]);
-               Player player = gameMap.getCurrentPlayer();
            }
        };
 
@@ -124,7 +123,6 @@ public class Main {
            public void call(Object... args) {
                GameMap gameMap = hero.getGameMap();
                gameMap.updateOnUpdateMap(args[0]);
-               Player player = gameMap.getCurrentPlayer();
            }
        };
 
@@ -134,3 +132,79 @@ public class Main {
 }
 
 ```
+
+- Để chắc chắn con bot của bạn có thể thực hiện hành động trong game, mình sẽ thử cho nó chạy lung tung
+- Sử dụng hàm ramdomMove như sau, bạn copy nó và paste vào trong class Main:
+
+```java
+
+public static String randomMove() {
+   String[] moves = {"u", "d", "l", "r"};
+   return moves[(int) (Math.random() * moves.length)];
+}
+```
+- Sau đó gọi hàm move trong hàm main như sau: 
+
+```java
+//code truoc do...
+try {
+   GameMap gameMap = hero.getGameMap();
+   gameMap.updateOnUpdateMap(args[0]);
+   hero.move(randomMove());
+} catch (IOException e) {
+   throw new RuntimeException(e);
+}
+//code con lai...
+```
+
+- Lúc này toàn bộ code của bạn sẽ như này:
+
+```java
+import io.socket.emitter.Emitter;
+import jsclub.codefest2024.sdk.model.GameMap;
+import jsclub.codefest2024.sdk.Hero;
+
+import java.io.IOException;
+
+public class Main {
+    private static final String SERVER_URL = "https://cf-server.jsclub.dev";
+    private static final String GAME_ID = "168470";
+    private static final String PLAYER_NAME = "top1";
+
+    public static String randomMove() {
+        String[] moves = {"u", "d", "l", "r"};
+        return moves[(int) (Math.random() * moves.length)];
+    }
+
+    public static void main(String[] args) throws IOException {
+        Hero hero = new Hero(GAME_ID, PLAYER_NAME);
+
+        Emitter.Listener onMapUpdate = new Emitter.Listener() {
+            @Override
+            public void call(Object... args) {
+
+                try {
+                    GameMap gameMap = hero.getGameMap();
+                    gameMap.updateOnUpdateMap(args[0]);
+
+                   hero.move(randomMove());
+
+
+                } catch (IOException e) {
+                    throw new RuntimeException(e);
+                }
+            }
+        };
+
+        hero.setOnMapUpdate(onMapUpdate);
+        hero.start(SERVER_URL);
+    }
+}
+```
+
+- Do mình vừa sửa code nên mình phải chạy lại code
+- Để nhanh hơn thì mình tắt đi bật lại game, sau đó thao tác lại bước 4
+- Do cần phải có nhiều hơn 1 người mới vào chơi được nên bạn chọn **Add player** sau đó chọn **Play**
+
+- Như vậy là mình đã hoàn thành xong các hướng dẫn cần thiết để có thể chơi game
+
