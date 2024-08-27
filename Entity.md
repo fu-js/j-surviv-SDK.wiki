@@ -1,7 +1,6 @@
 # **Inventory**
 **Mô tả**: Kho đồ của người chơi, chứa thông tin các vũ khí như súng, cận chiến, vũ khí ném; thông tin trang bị và vật phẩm trị thương.
 
-## Method:
 ### **1. getGun**
 ```java
 Weapon getGun()
@@ -35,7 +34,6 @@ Armor getArmor()
 # **Element**
 **Mô tả**: Bao gồm các thành phần trong trò chơi, bao gồm `player`, `enemy`, `weapon`, `obstacle`,...
 
-## Method:
 ### **1. getId**
 ```java
 String getId()
@@ -58,7 +56,6 @@ int getY()
 # **Weapon**
 **Mô tả**: Thông tin vũ khí, có 3 loại vũ khí là `gun`, `melee`, `throwable`
 
-## Method:
 ### **1. getPoint**
 ```java
 int getPoint()
@@ -98,7 +95,6 @@ int getRange()
 # **Player**
 **Mô tả**: Thông tin người chơi
 
-## Method:
 ### **1. getPlayerName**
 ```java
 String getPlayerName()
