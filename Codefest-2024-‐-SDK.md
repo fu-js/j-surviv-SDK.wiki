@@ -6,7 +6,7 @@
 
 💥 JS Club tạo ra sân chơi này không chỉ kích thích tư duy sáng tạo của bạn, mà còn là nơi giúp bạn có thể sống lại với ký ức tuổi thơ hồn nhiên và náo nhiệt. Hãy nhanh tay đăng ký tham gia để tiến vào thế giới lập trình vô cùng thú vị của 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟒 nhé!
 
-**Codefest 2024 - SDK là SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2024**
+**Codefest 2024 - SDK là SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2024.**
 
 **Các chức năng chính:**
 
