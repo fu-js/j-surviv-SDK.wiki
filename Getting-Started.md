@@ -1,6 +1,7 @@
+<---[Home](https://github.com/fu-js/j-surviv-SDK/wiki)
+
 Tài liệu này mô tả các bước cài đặt game & chạy SDK để connect
 
-***
 ## Bước 1: Set up phần mềm
 - Download Intellij Community: [Download Intellij](https://www.jetbrains.com/idea/download/?section=windows)
 
