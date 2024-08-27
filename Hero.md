@@ -3,27 +3,7 @@
 
 - **Mô tả**: Class chứa các method sử dụng để tạo người chơi cũng như kết nối với Server thi đấu.
 
-## **Constructor**:
-```java
-Hero(String playerID, String gameID)
-```
-- **playerID**: ID của người chơi.
-- **gameID**: ID của game muốn tham gia.
-
-## **Methods**:
-
-### **1. connectToServer**
-```java
-Boolean connectToServer(String serverUrl)
-```
-- **Mô tả**: Kết nối người chơi đến Server.
-- **Tham số**:
-  - `serverUrl`: URL của server muốn kết nối đến.
-- **Trả về**:
-  - `true`: Nếu kết nối thành công.
-  - `false`: Nếu kết nối thất bại.
-
-### **2. start**
+### **1. start**
 ```java
 void start(String serverUrl)
 ```
@@ -32,7 +12,7 @@ void start(String serverUrl)
   - `serverUrl`: URL của server muốn kết nối đến.
 - **Trả về**: Không có.
 
-### **3. getPlayerName**
+### **2. getPlayerName**
 ```java
 String getPlayerName()
 ```
@@ -40,7 +20,7 @@ String getPlayerName()
 - **Tham số**: Không có.
 - **Trả về**: `playerName` - Tên của người chơi.
 
-### **4. getGameID**
+### **3. getGameID**
 ```java
 String getGameID()
 ```
@@ -48,7 +28,7 @@ String getGameID()
 - **Tham số**: Không có.
 - **Trả về**: `gameID` - ID của game.
 
-### **5. getGameMap**
+### **4. getGameMap**
 ```java
 GameMap getGameMap()
 ```
@@ -56,7 +36,7 @@ GameMap getGameMap()
 - **Tham số**: Không có.
 - **Trả về**: `gameMap` - Thông tin của game.
 
-### **6. setOnMapUpdate**
+### **5. setOnMapUpdate**
 ```java
 void setOnMapUpdate(Emitter.Listener onMapUpdate)
 ```
@@ -65,7 +45,7 @@ void setOnMapUpdate(Emitter.Listener onMapUpdate)
   - `Emitter.Listener onMapUpdate` : method lắng nghe thông tin từ map
 - **Trả về**: Không có
 
-### **7. getInventory**
+### **6. getInventory**
 ```java
 Inventory getInventory()
 ```
@@ -74,7 +54,7 @@ Inventory getInventory()
 - **Trả về**:
   - `Inventory`: Danh sách vũ khí của người dùng
 
-### **8. move**
+### **7. move**
 ```java
 void move(String move)
 ```
@@ -82,7 +62,7 @@ void move(String move)
 - **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
 - **Trả về**: Không có
 
-### **9. shoot**
+### **8. shoot**
 ```java
 void shoot(String direction)
 ```
@@ -90,7 +70,7 @@ void shoot(String direction)
 - **Tham số**: `direction`: Hướng sẽ bắn
 - **Trả về**: Không có
 
-### **10. attack**
+### **9. attack**
 ```java
 void attack(String direction)
 ```
@@ -98,7 +78,7 @@ void attack(String direction)
 - **Tham số**: `direction`: Hướng đánh
 - **Trả về**: Không có
 
-### **11. throwItem**
+### **10. throwItem**
 ```java
 void throwItem(String direction)
 ```
@@ -106,7 +86,7 @@ void throwItem(String direction)
 - **Tham số**: `direction`: Bỏ đồ theo hướng
 - **Trả về**: Không có
 
-### **12. pickupItem**
+### **11. pickupItem**
 ```java
 void pickupItem()
 ```
@@ -114,7 +94,7 @@ void pickupItem()
 - **Tham số**: Không có
 - **Trả về**: Không có
 
-### **13. useItem**
+### **12. useItem**
 ```java
 void useItem(String itemId)
 ```
@@ -122,7 +102,7 @@ void useItem(String itemId)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
-### **14. revokeItem**
+### **13. revokeItem**
 ```java
 void revokeItem(String itemId)
 ```
