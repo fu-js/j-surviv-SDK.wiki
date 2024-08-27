@@ -1,3 +1,7 @@
+<p align="center"><img width="30%" src="https://scontent.fsgn14-1.fna.fbcdn.net/v/t39.30808-6/455617220_1018414033621185_4694413784556905284_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEnDSxlv8FTAxDrVM8vdUGaN5Cn2s_pp6E3kKfaz-mnoX2g4cO_LNbdAUnVnOtsIN19hXL-XUNQOy9gHKYTJyVj&_nc_ohc=3W2D0Jkjt1sQ7kNvgGZDZaO&_nc_ht=scontent.fsgn14-1.fna&oh=00_AYBi2tJ_Am3MUoRnBDrNcGrPhYzRn58WPoAkdmngLa8rGw&oe=66D382C1" alt="icon"></p>
+<h2 align="center">Codefest 2024 - SDK</h2>
+
+
 🔫 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟒 là một cuộc thi mà người tham gia sẽ cùng nhân vật trong trò chơi trở về những ngày hè tinh nghịch và sôi động qua lập trình. Để chiến thắng, bạn phải lập trình sử dụng những câu lệnh để điều khiển các con bot. Từ đó, các đội chơi sẽ tạo nên các chiến thuật riêng cùng nhân vật của mình để tham gia chiến đấu, tiêu diệt đối thủ, thu thập vật phẩm và vượt qua các thử thách.
 
 🌾 Trong trò chơi, bạn sẽ hóa thân thành đứa trẻ nghịch ngợm, ngây thơ, cùng bạn bè trải qua những cuộc phiêu lưu đầy màu sắc! Như câu nói “Nhất quỷ, nhì ma, thứ ba học trò” đám trẻ nhỏ hiếu động tinh nghịch đang khởi động chuỗi ngày quậy phá cùng những cuộc vui không hồi kết của mình tại 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟒.
