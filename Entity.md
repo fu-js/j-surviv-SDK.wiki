@@ -1,9 +1,6 @@
 # **Inventory**
 **Mô tả**: Kho đồ của người chơi, chứa thông tin các vũ khí như súng, cận chiến, vũ khí ném; thông tin trang bị và vật phẩm trị thương.
-## Contructor:
-```Java
-Inventory()
-```
+
 ## Method:
 ### **1. getGun**
 ```java
@@ -37,11 +34,7 @@ Armor getArmor()
  
 # **Element**
 **Mô tả**: Bao gồm các thành phần trong trò chơi, bao gồm `player`, `enemy`, `weapon`, `obstacle`,...
-## Contructor:
-```Java
-Inventory(String id)
-Element(int x, int y, String id, ElementType type)
-```
+
 ## Method:
 ### **1. getId**
 ```java
@@ -64,10 +57,7 @@ int getY()
 
 # **Weapon**
 **Mô tả**: Thông tin vũ khí, có 3 loại vũ khí là `gun`, `melee`, `throwable`
-## Contructor:
-```java
-Weapon(String id, ElementType type, int damage, int obstacleDamage, int capacity, int range)
-```
+
 ## Method:
 ### **1. getPoint**
 ```java
@@ -107,10 +97,7 @@ int getRange()
 
 # **Player**
 **Mô tả**: Thông tin người chơi
-## Contructor:
-```java
-Player()
-```
+
 ## Method:
 ### **1. getPlayerName**
 ```java
@@ -142,7 +129,7 @@ int getHp()
 ```
 - **Mô tả**: Lấy ra số máu hiện tại của người chơi
 
-### **5. getIsAlive**
+### **6. getIsAlive**
 ```java
 boolean getIsAlive()
 ```
