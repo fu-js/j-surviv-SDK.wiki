@@ -1,4 +1,4 @@
-<---[Home](https://github.com/fu-js/j-surviv-SDK/wiki)
+<---[Home](https://github.com/fu-js/j-surviv-SDK/wiki/Codefest-2024-‐-SDK)
 
 Tài liệu này liệt kê tổng quan về tất cả các class và method được sử dụng trong bộ SDK của Codefest 2024.
 * [Hero](https://github.com/fu-js/j-surviv-SDK/wiki/Hero)
