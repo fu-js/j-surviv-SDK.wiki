@@ -133,42 +133,55 @@ public class Main {
 
 ```
 
-- Để chắc chắn con bot của bạn có thể thực hiện hành động trong game, mình sẽ thử cho nó chạy lung tung
-- Sử dụng hàm ramdomMove như sau, bạn copy nó và paste vào trong class Main:
+- Để chắc chắn con bot của bạn có thể thực hiện hành động trong game, mình sẽ thử cho nó đi lấy súng
+- Sử dụng if-else để nó sẽ là mỗi condition(step) thực hiện một action
+- Mình sử dụng thuật toán như sau, bạn copy nó và paste vào trong class Main:
 
 ```java
+Player player = gameMap.getCurrentPlayer();
+List<Player> otherPlayers = gameMap.getOtherPlayerInfo();
+List<Obstacle> restricedList = gameMap.getListIndestructibleObstacles();
+restricedList.addAll(gameMap.getListChests());
+restricedList.addAll(gameMap.getListTraps());
+Node currentNode = new Node(player.getX(), player.getY());
+List<Node> restrictedNodes = new ArrayList<>();
 
-public static String randomMove() {
-   String[] moves = {"u", "d", "l", "r"};
-   return moves[(int) (Math.random() * moves.length)];
-}
-```
-- Sau đó gọi hàm move trong hàm main như sau: 
+List<Node> otherPlayesNode = new ArrayList<>();
 
-```java
-//code truoc do...
-try {
-   GameMap gameMap = hero.getGameMap();
-   gameMap.updateOnUpdateMap(args[0]);
-   hero.move(randomMove());
-} catch (IOException e) {
-   throw new RuntimeException(e);
+for (Player p : otherPlayers) {
+    if(p.getIsAlive()){
+        otherPlayesNode.add(new Node(p.getX(), p.getY()));
+    }
 }
-//code con lai...
+for (Obstacle o : restricedList) {
+    restrictedNodes.add(new Node(o.getX(), o.getY()));
+}
+
+Weapon isUseGun = hero.getInventory().getGun();
+final boolean[] pickedUpGun = {isUseGun != null};
+
+System.out.println("inventory: " + isUseGun);
+System.out.println("is picked up: " + pickedUpGun[0]);
+if (!pickedUpGun[0]) {
+    List<Weapon> gunList = gameMap.getAllGun();
+    Node nearestGun = Distance.nearestNode(currentNode, gunList);
+
+    if (currentNode.getX() == nearestGun.getX() && currentNode.getY() == nearestGun.getY()) {
+        hero.pickupItem();
+        pickedUpGun[0] = true;
+    } else {
+        restrictedNodes.addAll(otherPlayesNode);
+        hero.move(ShortestPath.getShortestPath(gameMap, restrictedNodes, currentNode, nearestGun, false));
+    }
+}
 ```
 
 - Lúc này toàn bộ code của bạn sẽ như này:
 
 ```java
-import io.socket.emitter.Emitter;
-import jsclub.codefest2024.sdk.model.GameMap;
-import jsclub.codefest2024.sdk.Hero;
-
-import java.io.IOException;
-
 public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
-    private static final String GAME_ID = "168470";
+    private static final String GAME_ID = "180294";
     private static final String PLAYER_NAME = "top1";
 
     public static String randomMove() {
@@ -186,11 +199,44 @@ public class Main {
                 try {
                     GameMap gameMap = hero.getGameMap();
                     gameMap.updateOnUpdateMap(args[0]);
+                    Player player = gameMap.getCurrentPlayer();
+                    List<Player> otherPlayers = gameMap.getOtherPlayerInfo();
+                    List<Obstacle> restricedList = gameMap.getListIndestructibleObstacles();
+                    restricedList.addAll(gameMap.getListChests());
+                    restricedList.addAll(gameMap.getListTraps());
+                    Node currentNode = new Node(player.getX(), player.getY());
+                    List<Node> restrictedNodes = new ArrayList<>();
 
-                   hero.move(randomMove());
+                    List<Node> otherPlayesNode = new ArrayList<>();
 
+                    for (Player p : otherPlayers) {
+                        if(p.getIsAlive()){
+                            otherPlayesNode.add(new Node(p.getX(), p.getY()));
+                        }
+                    }
+                    for (Obstacle o : restricedList) {
+                        restrictedNodes.add(new Node(o.getX(), o.getY()));
+                    }
 
-                } catch (IOException e) {
+                    Weapon isUseGun = hero.getInventory().getGun();
+                    final boolean[] pickedUpGun = {isUseGun != null};
+
+                    System.out.println("inventory: " + isUseGun);
+                    System.out.println("is picked up: " + pickedUpGun[0]);
+                    if (!pickedUpGun[0]) {
+                        List<Weapon> gunList = gameMap.getAllGun();
+                        Node nearestGun = Distance.nearestNode(currentNode, gunList);
+
+                        if (currentNode.getX() == nearestGun.getX() && currentNode.getY() == nearestGun.getY()) {
+                            hero.pickupItem();
+                            pickedUpGun[0] = true;
+                        } else {
+                            restrictedNodes.addAll(otherPlayesNode);
+                            hero.move(ShortestPath.getShortestPath(gameMap, restrictedNodes, currentNode, nearestGun, false));
+                        }
+                    }
+
+} catch (IOException e) {
                     throw new RuntimeException(e);
                 }
             }
