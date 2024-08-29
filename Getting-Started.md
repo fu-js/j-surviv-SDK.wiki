@@ -135,7 +135,7 @@ public class Main {
 
 - Để chắc chắn con bot của bạn có thể thực hiện hành động trong game, mình sẽ thử cho nó đi lấy súng
 - Sử dụng if-else để nó sẽ là mỗi condition(step) thực hiện một action
-- Mình sử dụng thuật toán như sau, bạn copy nó và paste vào trong class Main:
+- Mình sử dụng thuật toán như sau, bạn copy nó và paste vào trong hàm **call** class **Main**:
 
 ```java
 Player player = gameMap.getCurrentPlayer();
