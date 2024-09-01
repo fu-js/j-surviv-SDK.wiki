@@ -3,7 +3,7 @@
 
 - **Mô tả**: Class chứa các method hỗ trợ người chơi.
 
-### **1. getGameMap**
+### **1. getShortestPath**
 ```java
 String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current, Node target, boolean skipDarkArea)
 ```
@@ -23,7 +23,7 @@ String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current
          + 'd': bot sẽ đi xuống dưới `(x, y - 1)`
 
 
-### **2. **
+### **2. checkInsideSafeArea**
 ```java
 bool checkInsideSafeArea(Node x, int darkAreaSize, int mapSize)
 ```
