@@ -18,9 +18,9 @@ String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current
     + `String`: Một dãy các chỉ dẫn liên tiếp để đi từ vị trí `current` đến vị trí `target`
     + Nếu người dùng hiện tại ở vị trí (x, y), sẽ có 4 hướng:
          + `l`: bot sẽ rẽ trái `(x - 1, y)`
-         + 'r': bot sẽ rẽ phải `(x + 1, y)`
-         + 'u': bot sẽ đi lên trên `(x, y + 1)`
-         + 'd': bot sẽ đi xuống dưới `(x, y - 1)`
+         + `r`: bot sẽ rẽ phải `(x + 1, y)`
+         + `u`: bot sẽ đi lên trên `(x, y + 1)`
+         + `d`: bot sẽ đi xuống dưới `(x, y - 1)`
 
 
 ### **2. checkInsideSafeArea**
@@ -29,7 +29,7 @@ bool checkInsideSafeArea(Node x, int darkAreaSize, int mapSize)
 ```
 - **Mô tả**: Hàm kiểm tra xem 1 vị trí node x có ở trong vùng an toàn hay không
 - **Tham số**:
-    + Node `x`: vị trí mà bạn muốn kiểm tra
+    + `x`: vị trí mà bạn muốn kiểm tra
     + `darkAreaSize`: Kích thước của vùng tối.
     + `mapSize`: Kích thước của bản đồ.
 - **Trả về**:
