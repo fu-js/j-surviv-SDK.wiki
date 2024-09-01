@@ -1,5 +1,5 @@
 
-- **Package**: `jsclub.codefest.sdk.model`
+- **Package**: `jsclub.codefest.sdk.algorithm`
 
 - **Mô tả**: Class chứa các method hỗ trợ người chơi.
 
@@ -23,67 +23,15 @@ String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current
          + 'd': bot sẽ đi xuống dưới `(x, y - 1)`
 
 
-### **2. getInventory**
+### **2. **
 ```java
-Inventory getInventory()
+bool checkInsideSafeArea(Node x, int darkAreaSize, int mapSize)
 ```
-- **Mô tả**: Lấy thông tin về danh sách vũ khí của người dùng
-- **Tham số**: Không có
+- **Mô tả**: Hàm kiểm tra xem 1 vị trí node x có ở trong vùng an toàn hay không
+- **Tham số**:
+    + Node `x`: vị trí mà bạn muốn kiểm tra
+    + `darkAreaSize`: Kích thước của vùng tối.
+    + `mapSize`: Kích thước của bản đồ.
 - **Trả về**:
-  - `Inventory`: Danh sách vũ khí của người dùng
-
-### **3. move**
-```java
-void move(String move)
-```
-- **Mô tả**: Hàm giúp người dùng di chuyển
-- **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
-- **Trả về**: Không có
-
-### **4. shoot**
-```java
-void shoot(String direction)
-```
-- **Mô tả**: Hàm giúp người dùng bắn đạn
-- **Tham số**: `direction`: Hướng sẽ bắn
-- **Trả về**: Không có
-
-### **5. attack**
-```java
-void attack(String direction)
-```
-- **Mô tả**: Hàm giúp người dùng tấn công cận chiến
-- **Tham số**: `direction`: Hướng đánh
-- **Trả về**: Không có
-
-### **6. throwItem**
-```java
-void throwItem(String direction)
-```
-- **Mô tả**: Hàm giúp người bỏ đồ đang cầm trên tay
-- **Tham số**: `direction`: Bỏ đồ theo hướng
-- **Trả về**: Không có
-
-### **7. pickupItem**
-```java
-void pickupItem()
-```
-- **Mô tả**: Hàm giúp người chơi nhặt đồ
-- **Tham số**: Không có
-- **Trả về**: Không có
-
-### **8. useItem**
-```java
-void useItem(String itemId)
-```
-- **Mô tả**: Hàm giúp người chơi sử dụng item
-- **Tham số**: `itemId`: id của item
-- **Trả về**: Không có
-
-### **9. revokeItem**
-```java
-void revokeItem(String itemId)
-```
-- **Mô tả**: Hàm giúp người chơi thu hồi item vào balo
-- **Tham số**: `itemId`: id của item
-- **Trả về**: Không có
+    + `true`: Nếu node `x` ở trong vùng an toàn.
+    + `false`: Nếu node `x` ở ngoài vùng an toàn.
