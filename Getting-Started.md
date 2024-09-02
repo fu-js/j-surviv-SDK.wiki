@@ -51,13 +51,6 @@ import jsclub.codefest2024.sdk.Hero;
 import java.io.IOException;
 
 public class Main {
-    import io.socket.emitter.Emitter;
-import jsclub.codefest2024.sdk.model.GameMap;
-import jsclub.codefest2024.sdk.Hero;
-
-import java.io.IOException;
-
-public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
     private static final String GAME_ID = "168470";
     private static final String PLAYER_NAME = "top1";
