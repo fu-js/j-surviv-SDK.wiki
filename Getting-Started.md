@@ -52,7 +52,7 @@ import java.io.IOException;
 
 public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
-    private static final String GAME_ID = "168470";
+    private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "top1";
 
 
@@ -79,22 +79,25 @@ public class Main {
 
 - Sau đó mở game lên, giao diện của game sẽ như này
 
-![Screenshot 2024-08-23 123044](https://github.com/user-attachments/assets/80f0238f-d7c6-410d-a0f2-0748f3592cca)
-- Lúc này trên màn hình sẽ có game ID, lúc này là 131542
+![Screenshot 2024-09-03 002228](https://github.com/user-attachments/assets/86fb03af-9749-4274-89b6-b818ccd44d6f)
+
+- Lúc này trên màn hình sẽ có game ID, lúc này là 142450
 Sau đó bạn sẽ nhập game id vào code trong file main của bạn
 
 ```
-private static final String GAME_ID = "131542"; 
+private static final String GAME_ID = "142450"; 
 ```
 
 - Sau đó bạn run Project
 
-![Screenshot 2024-08-23 123320](https://github.com/user-attachments/assets/45c7fbed-f14d-4b5d-b288-a745a5ab83e8)
+![Screenshot 2024-09-03 002531](https://github.com/user-attachments/assets/b0417213-6ac3-4b72-a184-7e751e8a9c4c)
+
+
 - Project sẽ log ra connected to server, lúc này bạn đã thành công connect to server
 
 - Lúc này trong game sẽ hiện lên người chơi với tên tương ứng trong code
 
-![Screenshot 2024-08-23 123419](https://github.com/user-attachments/assets/f893bc5b-6ba1-4964-8fbe-cad16544adfd)
+![Screenshot 2024-09-03 002549](https://github.com/user-attachments/assets/116d86ef-5b31-4510-9361-714eb1114297)
 
 ## Bước 5: Chạy thử bot
 - Như bạn đã biết đoạn code ở bước 4 để kết nối vào game
