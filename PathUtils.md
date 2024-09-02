@@ -1,5 +1,5 @@
 
-- **Package**: `jsclub.codefest2024.sdk.algorithm.PathUtils`
+- **Package**: `jsclub.codefest2024.sdk.algorithm`
 
 - **Mô tả**: Class chứa các method hỗ trợ người chơi.
 
