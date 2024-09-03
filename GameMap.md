@@ -3,23 +3,7 @@
 - **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
 
-### **1. updateOnInitMap**
-```java
-void updateOnInitMap(Object arg)
-```
-- **Mô tả**: Khởi tạo map.
-- **Tham số**:
-  - `arg`
-- **Trả về**: Không có
-### **2. updateOnUpdateMap**
-```java
-void updateOnUpdateMap(Object arg)
-```
-- **Mô tả**: Cập nhật map.
-- **Tham số**:
-  - `arg`
-- **Trả về**: Không có
-### **3. getElementByIndex**
+### **1. getElementByIndex**
 ```java
 Element getElementByIndex(int x, int y)
 ```
@@ -30,7 +14,7 @@ Element getElementByIndex(int x, int y)
 - **Trả về**: 
   - `Element`: Element
 
-### **4. getAllGun / getAllMelee / getAllThrowable**
+### **2. getAllGun / getAllMelee / getAllThrowable**
 ```java
 List<Weapon> getAllGun()
 List<Weapon> getAllMelee()
@@ -41,7 +25,7 @@ List<Weapon> getAllThrowable()
 - **Trả về**: 
   - `List<Weapon>`: Danh sách vũ khí loại `Gun` / `Melee` / `Throwable` tương ứng
 
-### **5. getListWeapons**
+### **3. getListWeapons**
 ```java
 List<Weapon> getListWeapons()
 ```
@@ -50,7 +34,7 @@ List<Weapon> getListWeapons()
 - **Trả về**: 
   - `List<Weapon>`: Danh sách vũ khí
 
-### **6. getMapSize**
+### **4. getMapSize**
 ```java
 int getMapSize()
 ```
@@ -59,7 +43,7 @@ int getMapSize()
 - **Trả về**: 
   - `int`: độ rộng của map
 
-### **7. getDarkAreaSize**
+### **5. getDarkAreaSize**
 ```java
 int getDarkAreaSize()
 ```
@@ -70,7 +54,7 @@ int getDarkAreaSize()
 
 ![image](https://github.com/user-attachments/assets/00c2d77e-d5df-4f79-b977-0e84fcded08e)
 
-### **8. getListEnemies**
+### **6. getListEnemies**
 ```java
 List<Enemy> getListEnemies()
 ```
@@ -79,7 +63,7 @@ List<Enemy> getListEnemies()
 - **Trả về**: 
   - `List<Enemy>`: danh sách kẻ thù
 
-### **9. getListIndestructibleObstacles / getListTraps / getListChests**
+### **7. getListIndestructibleObstacles / getListTraps / getListChests**
 ```java
 List<Obstacle> getListIndestructibleObstacles()
 List<Obstacle> getListTraps()
@@ -90,7 +74,7 @@ List<Obstacle> getListChests()
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản
 
-### **10. getListHealingItems**
+### **8. getListHealingItems**
 ```java
 List<HealingItem> getListHealingItems()
 ```
@@ -99,7 +83,7 @@ List<HealingItem> getListHealingItems()
 - **Trả về**: 
   - `List<HealingItem>`: danh sách vật phẩm chữa bệnh
 
-### **11. getListArmors**
+### **9. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
@@ -108,7 +92,7 @@ List<Armor> getListArmors()
 - **Trả về**: 
   - `List<Armor>`: danh sách trang bị
 
-### **12. getListBullets**
+### **10. getListBullets**
 ```java
 List<Bullet> getListBullets()
 ```
@@ -117,7 +101,7 @@ List<Bullet> getListBullets()
 - **Trả về**: 
   - `List<Bullet>`: danh sách đạn 
 
-### **13. getOtherPlayerInfo**
+### **11. getOtherPlayerInfo**
 ```java
 List<Player> getOtherPlayerInfo()
 ```
@@ -126,7 +110,7 @@ List<Player> getOtherPlayerInfo()
 - **Trả về**: 
   - `List<Player>`: danh sách người chơi 
 
-### **14. getCurrentPlayer**
+### **12. getCurrentPlayer**
 ```java
 Player getCurrentPlayer()
 ```
