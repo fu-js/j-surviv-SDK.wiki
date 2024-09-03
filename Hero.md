@@ -32,7 +32,7 @@ void move(String move)
 ```java
 void shoot(String direction)
 ```
-- **Mô tả**: Hàm giúp người dùng bắn đạn
+- **Mô tả**: Hàm giúp người dùng vũ khí tầm xa (gun)
 - **Tham số**: `direction`: Hướng sẽ bắn
 - **Trả về**: Không có
 
@@ -40,7 +40,7 @@ void shoot(String direction)
 ```java
 void attack(String direction)
 ```
-- **Mô tả**: Hàm giúp người dùng tấn công cận chiến
+- **Mô tả**: Hàm giúp người dùng tấn công cận chiến (melee)
 - **Tham số**: `direction`: Hướng đánh
 - **Trả về**: Không có
 
@@ -56,7 +56,7 @@ void throwItem(String direction)
 ```java
 void pickupItem()
 ```
-- **Mô tả**: Hàm giúp người chơi nhặt đồ
+- **Mô tả**: Hàm giúp người chơi nhặt đồ (nếu vị trí đồ trùng vị trí người chơi)
 - **Tham số**: Không có
 - **Trả về**: Không có
 
@@ -64,7 +64,7 @@ void pickupItem()
 ```java
 void useItem(String itemId)
 ```
-- **Mô tả**: Hàm giúp người chơi sử dụng vật phẩm trị thương (healingIteam)
+- **Mô tả**: Hàm giúp người chơi sử dụng vật phẩm trị thương (healingItem)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
