@@ -48,8 +48,8 @@ void attack(String direction)
 ```java
 void throwItem(String direction)
 ```
-- **Mô tả**: Hàm giúp người bỏ đồ đang cầm trên tay
-- **Tham số**: `direction`: Bỏ đồ theo hướng
+- **Mô tả**: Hàm giúp người chơi ném vũ khí dạng ném (throwable)
+- **Tham số**: `direction`: Ném theo hướng
 - **Trả về**: Không có
 
 ### **7. pickupItem**
@@ -64,7 +64,7 @@ void pickupItem()
 ```java
 void useItem(String itemId)
 ```
-- **Mô tả**: Hàm giúp người chơi sử dụng item
+- **Mô tả**: Hàm giúp người chơi sử dụng vật phẩm trị thương (healingIteam)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
@@ -72,6 +72,6 @@ void useItem(String itemId)
 ```java
 void revokeItem(String itemId)
 ```
-- **Mô tả**: Hàm giúp người chơi thu hồi item vào balo
+- **Mô tả**: Hàm giúp người chơi bỏ đồ ra khỏi túi
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
