@@ -8,7 +8,7 @@
 Weapon getGun()
 Weapon getMelee()
 ```
-- **Mô tả**: Lấy thông tin vũ khí tầm xa (`gun`) / vũ khí cận chiến (`melee`) trong kho đồ.
+- **Mô tả**: Lấy thông tin vũ khí tầm xa `gun` / vũ khí cận chiến `melee` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
@@ -16,7 +16,7 @@ Weapon getMelee()
 ```java
 List<Weapon> getListThrowable()
 ```
-- **Mô tả**: Lấy danh sách thông tin vũ khí dạng ném (`throwable`) trong kho đồ.
+- **Mô tả**: Lấy danh sách thông tin vũ khí dạng ném `throwable` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
@@ -24,7 +24,7 @@ List<Weapon> getListThrowable()
 ```java
 List<HealingItem> getListHealingItem()
 ```
-- **Mô tả**: Lấy danh sách thông tin vật phẩm trị thương (`healingItem`) trong kho đồ.
+- **Mô tả**: Lấy danh sách thông tin vật phẩm trị thương `healingItem` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
