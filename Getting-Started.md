@@ -12,7 +12,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Mở Intellij vừa dược tải về, chọn New Project
 
 ![Screenshot 2024-08-23 114342](https://github.com/user-attachments/assets/0235b7ab-cda2-4624-a04f-9bbee9c9e63b)
-- Đặt tên cho Project và bấm nút **Create**
+- Đặt tên cho Project và bấm nút **Create**, lưu ý hãy chọn phiên bản JDK từ 20 trở lên
 
 ![Screenshot 2024-08-23 114655](https://github.com/user-attachments/assets/defec88c-b7cc-4df2-85c7-272622d56a4f)
 - Khi này bạn sẽ được giao diện của Project 
