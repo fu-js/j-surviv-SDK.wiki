@@ -54,10 +54,11 @@ public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "top1";
+    private static final String PLAYER_KEY = "";
 
 
     public static void main(String[] args) throws IOException {
-        Hero hero = new Hero(GAME_ID, PLAYER_NAME);
+        Hero hero = new Hero(GAME_ID, PLAYER_NAME, PLAYER_KEY);
 
         Emitter.Listener onMapUpdate = new Emitter.Listener() {
             @Override
@@ -113,10 +114,10 @@ public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
     private static final String GAME_ID = "168470";
     private static final String PLAYER_NAME = "top1";
-
+    private static final String PLAYER_KEY = "";
 
     public static void main(String[] args) throws IOException {
-        Hero hero = new Hero(GAME_ID, PLAYER_NAME);
+        Hero hero = new Hero(GAME_ID, PLAYER_NAME, PLAYER_KEY);
 
         Emitter.Listener onMapUpdate = new Emitter.Listener() {
             @Override
@@ -194,9 +195,10 @@ public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
     private static final String GAME_ID = "180294";
     private static final String PLAYER_NAME = "top1";
+    private static final String PLAYER_KEY = "";
 
     public static void main(String[] args) throws IOException {
-        Hero hero = new Hero(GAME_ID, PLAYER_NAME);
+        Hero hero = new Hero(GAME_ID, PLAYER_NAME, PLAYER_KEY);
 
         Emitter.Listener onMapUpdate = new Emitter.Listener() {
             @Override
