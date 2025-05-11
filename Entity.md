@@ -141,6 +141,19 @@ int getDamage()
 ```
 - **Mô tả**: Lấy ra sát thương của kẻ thù.
 
+# Ally
+### **1. getHp**
+```java
+int getHp()
+```
+- **Mô tả**: Lấy ra lượng máu được hồi trong 1 lần chạm vào ally.
+### **2. getCooldown**
+```java
+int getCooldown()
+```
+- **Mô tả**: Lấy ra thời gian hồi giữa 2 lần chạm vào ally.
+
+
 # Armor
 ### **1. getPoint**
 ```java
