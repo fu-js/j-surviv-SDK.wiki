@@ -6,7 +6,7 @@
 
 💥 𝐉𝐒 𝐂𝐥𝐮𝐛 tạo ra sân chơi này để trao cơ hội cho những người trẻ được thử thách chính mình, vượt qua vùng an toàn và khám phá một điều không dễ tìm thấy: “Khi mọi bản đồ đều vô dụng, người dẫn đường duy nhất còn lại là chính bạn.”
 
-🔺 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟓 đã bắt đầu. Còn bạn đã sẵn sàng gia nhập đội thám hiểm chưa? Hãy nhanh tay đăng ký tham gia để tiến vào thế giới lập trình vô cùng thú vị của 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟓 nhé! 
+🔺 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟓 đã bắt đầu.
 
 **Codefest 2025 - SDK là SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2025.**
 
