@@ -25,13 +25,12 @@ String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current
 
 ### **2. checkInsideSafeArea**
 ```java
-bool checkInsideSafeArea(Node x, int darkAreaSize, int mapSize)
+bool checkInsideSafeArea(Node x, int safeAreaSize)
 ```
 - **Mô tả**: Hàm kiểm tra xem 1 vị trí node x có ở trong vùng an toàn hay không
 - **Tham số**:
     + `x`: vị trí mà bạn muốn kiểm tra
-    + `darkAreaSize`: Kích thước của vùng tối.
-    + `mapSize`: Kích thước của bản đồ.
+    + `safeAreaSize`: Kích thước của vùng an toàn.
 - **Trả về**:
     + `true`: Nếu node `x` ở trong vùng an toàn.
     + `false`: Nếu node `x` ở ngoài vùng an toàn.
