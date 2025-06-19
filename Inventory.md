@@ -32,7 +32,7 @@ Weapon getMelee()
 
 ### **3. getThrowable**
 ```java
-Weapon getThrowable
+Weapon getThrowable()
 ```
 - **Mô tả**: Lấy danh sách thông tin vũ khí dạng ném `throwable` trong kho đồ.
 - **Tham số**: không có
