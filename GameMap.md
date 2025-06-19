@@ -80,6 +80,24 @@ List<Obstacle> getListObstacles()
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản
 
+### **8. getListObstaclesByTag**
+```java
+List<Obstacle> getListObstaclesByTag(String tag)
+```
+- **Mô tả**: Lấy thông tin về tất cả `Obstacle`(vật cản) trên bản đồ theo mỗi loại thuộc tính của vật cản.
+- **Tham số**: `tag`:  Thẻ thuộc tính: `"DESTRUCTIBLE"`, `"TRAP"`, `"CAN_GO_THROUGH"`, `"CAN_SHOOT_THROUGH"`, "PULLABLE_ROPE", `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
+- **Trả về**: 
+  - `List<Obstacle>`: danh sách vật cản
+
+### **8. getListBuildings**
+```java
+List<Building> getListBuildings()
+```
+- **Mô tả**: Lấy thông tin tất cả `Building`(vật cản) gồm chướng ngại vật, cổng dịch chuyển, bẫy và rương trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Obstacle>`: danh sách vật cản
+
 ### **9. getListHealingItems**
 ```java
 List<HealingItem> getListHealingItems()
