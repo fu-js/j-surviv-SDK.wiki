@@ -2,7 +2,7 @@
 
 - **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
-###**1. Constructor**
+### **1. Constructor**
 ```java
 Inventory()
 ```
