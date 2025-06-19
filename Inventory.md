@@ -2,25 +2,43 @@
 
 - **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
+###**1. Constructor**
+```java
+Inventory()
+```
+- **Mô tả**: Inventory(): Khởi tạo kho đồ với vũ khí cận chiến mặc định là `HAND`.
+- **Tham số**: không có
+- **Trả về**: không có
+```java
+Inventory(List<ItemData> items)
+```
+- **Mô tả**: Inventory():  Khởi tạo kho đồ từ danh sách vật phẩm ban đầu. Tự động phân loại và thêm các vật phẩm tương ứng.
+- **Tham số**: `items` – danh sách các vật phẩm kiểu `ItemData`
+- **Trả về**: không có
 
-### **1. getGun / getMelee**
+### **2. getGun / getMelee**
 ```java
 Weapon getGun()
+```
+- **Mô tả**: Lấy vũ khí súng hiện tại của người chơi.
+- **Tham số**: không có
+- **Trả về**: không có
+```java
 Weapon getMelee()
 ```
-- **Mô tả**: Lấy thông tin vũ khí tầm xa `gun` / vũ khí cận chiến `melee` trong kho đồ.
+- **Mô tả**: Lấy vũ khí cận chiến hiện tại.
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **2. getListThrowable**
+### **3. getThrowable**
 ```java
-List<Weapon> getListThrowable()
+Weapon getThrowable
 ```
 - **Mô tả**: Lấy danh sách thông tin vũ khí dạng ném `throwable` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **3. getListHealingItem**
+### **4. getListHealingItem**
 ```java
 List<HealingItem> getListHealingItem()
 ```
@@ -28,9 +46,9 @@ List<HealingItem> getListHealingItem()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **4. getArmor**
+### **5. getListArmor**
 ```java
-Armor getArmor()
+List<Armor> getListArmor()
 ```
 - **Mô tả**: Lấy danh sách thông tin trang bị (`armor`) trong kho đồ.
 - **Tham số**: không có
