@@ -86,7 +86,7 @@ List<Obstacle> getListObstaclesByTag(String tag)
 ```
 - **Mô tả**: Lấy thông tin về tất cả `Obstacle`(vật cản) trên bản đồ theo mỗi loại thuộc tính của vật cản.
 - **Tham số**: `tag`:  Thẻ thuộc tính: 
-  -`"DESTRUCTIBLE"`, `"TRAP"`, `"CAN_GO_THROUGH"`, `"CAN_SHOOT_THROUGH"`, `"PULLABLE_ROPE"`, `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
+  - `"DESTRUCTIBLE"`, `"TRAP"`, `"CAN_GO_THROUGH"`, `"CAN_SHOOT_THROUGH"`, `"PULLABLE_ROPE"`, `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản theo thuộc tính tương ứng
 
