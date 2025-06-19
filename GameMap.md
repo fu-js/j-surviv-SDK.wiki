@@ -14,7 +14,7 @@ Element getElementByIndex(int x, int y)
 - **Trả về**: 
   - `Element`: Element
 
-### **4. getMapSize**
+### **2. getMapSize**
 ```java
 int getMapSize()
 ```
@@ -23,7 +23,7 @@ int getMapSize()
 - **Trả về**: 
   - `int`: độ rộng của map
 
-### **5. getSafeZone**
+### **3. getSafeZone**
 ```java
 int getSafeZone()
 ```
@@ -32,7 +32,7 @@ int getSafeZone()
 - **Trả về**: 
   - `int`: bán kính vùng an toàn của map
 
-### **3. getListWeapons**
+### **4. getListWeapons**
 ```java
 List<Weapon> getListWeapons()
 ```
@@ -41,7 +41,7 @@ List<Weapon> getListWeapons()
 - **Trả về**: 
   - `List<Weapon>`: danh sách vũ khí
 
-### **2. getAllGun / getAllMelee / getAllThrowable/ getAllSpecial**
+### **5. getAllGun / getAllMelee / getAllThrowable/ getAllSpecial**
 ```java
 List<Weapon> getAllGun()
 List<Weapon> getAllMelee()
