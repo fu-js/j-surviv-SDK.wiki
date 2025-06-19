@@ -14,16 +14,17 @@ Element getElementByIndex(int x, int y)
 - **Trả về**: 
   - `Element`: Element
 
-### **2. getAllGun / getAllMelee / getAllThrowable**
+### **2. getAllGun / getAllMelee / getAllThrowable/ getAllSpecial**
 ```java
 List<Weapon> getAllGun()
 List<Weapon> getAllMelee()
 List<Weapon> getAllThrowable()
+List<Weapon> getAllSpecial()
 ```
-- **Mô tả**: Lấy thông tin tất cả vũ khí loại `Gun` / `Melee` / `Throwable` tương ứng trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<Weapon>`: Danh sách vũ khí loại `Gun` / `Melee` / `Throwable` tương ứng
+  - `List<Weapon>`: Danh sách vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng
 
 ### **3. getListWeapons**
 ```java
@@ -43,16 +44,14 @@ int getMapSize()
 - **Trả về**: 
   - `int`: độ rộng của map
 
-### **5. getDarkAreaSize**
+### **5. getSafeZone**
 ```java
-int getDarkAreaSize()
+int getSafeZone()
 ```
-- **Mô tả**: Lấy độ rộng vùng tối của map
+- **Mô tả**: Lấy bán kính vùng an toàn (tính từ tâm của map)
 - **Tham số**: Không có
 - **Trả về**: 
-  - `int`: độ rộng vùng tối của map
-
-![image](https://github.com/user-attachments/assets/00c2d77e-d5df-4f79-b977-0e84fcded08e)
+  - `int`: bán kính vùng an toàn của map
 
 ### **6. getListEnemies**
 ```java
@@ -63,18 +62,25 @@ List<Enemy> getListEnemies()
 - **Trả về**: 
   - `List<Enemy>`: danh sách kẻ thù
 
-### **7. getListIndestructibleObstacles / getListTraps / getListChests**
+### **7. getListAllies**
 ```java
-List<Obstacle> getListIndestructibleObstacles()
-List<Obstacle> getListTraps()
-List<Obstacle> getListChests()
+List<Ally> getListAllies()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) gồm chướng ngại vật không thể phá hủy, bẫy và rương trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Ally`(NPC đồng minh) trên bản đồ 
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Ally>`: danh sách đồng minh
+
+### **8. getListObstacles**
+```java
+List<Obstacle> getListObstacles()
+```
+- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) gồm chướng ngại vật, cổng dịch chuyển, bẫy và rương trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản
 
-### **8. getListHealingItems**
+### **9. getListHealingItems**
 ```java
 List<HealingItem> getListHealingItems()
 ```
@@ -83,7 +89,7 @@ List<HealingItem> getListHealingItems()
 - **Trả về**: 
   - `List<HealingItem>`: danh sách vật phẩm chữa bệnh
 
-### **9. getListArmors**
+### **10. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
@@ -92,7 +98,7 @@ List<Armor> getListArmors()
 - **Trả về**: 
   - `List<Armor>`: danh sách trang bị
 
-### **10. getListBullets**
+### **11. getListBullets**
 ```java
 List<Bullet> getListBullets()
 ```
@@ -101,7 +107,7 @@ List<Bullet> getListBullets()
 - **Trả về**: 
   - `List<Bullet>`: danh sách đạn 
 
-### **11. getOtherPlayerInfo**
+### **12. getOtherPlayerInfo**
 ```java
 List<Player> getOtherPlayerInfo()
 ```
@@ -110,7 +116,7 @@ List<Player> getOtherPlayerInfo()
 - **Trả về**: 
   - `List<Player>`: danh sách người chơi 
 
-### **12. getCurrentPlayer**
+### **13. getCurrentPlayer**
 ```java
 Player getCurrentPlayer()
 ```
