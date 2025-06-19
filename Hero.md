@@ -46,13 +46,24 @@ void attack(String direction)
 
 ### **6. throwItem**
 ```java
-void throwItem(String direction)
+void throwItem(String direction, int distance)
 ```
 - **Mô tả**: Hàm giúp người chơi ném vũ khí dạng ném (throwable)
+- **Tham số**: 
+    - `direction`: Ném theo hướng
+    - `distance`: Khoảng cách ném
+- **Trả về**: Không có
+
+### **7. useSpecial**
+```java
+void useSpecial(String direction)
+```
+- **Mô tả**: Hàm giúp người chơi dùng vũ khí dạng đặc biệt (special)
 - **Tham số**: `direction`: Ném theo hướng
 - **Trả về**: Không có
 
-### **7. pickupItem**
+
+### **8. pickupItem**
 ```java
 void pickupItem()
 ```
@@ -60,7 +71,7 @@ void pickupItem()
 - **Tham số**: Không có
 - **Trả về**: Không có
 
-### **8. useItem**
+### **9. useItem**
 ```java
 void useItem(String itemId)
 ```
@@ -68,7 +79,7 @@ void useItem(String itemId)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
-### **9. revokeItem**
+### **10. revokeItem**
 ```java
 void revokeItem(String itemId)
 ```
