@@ -14,27 +14,6 @@ Element getElementByIndex(int x, int y)
 - **Trả về**: 
   - `Element`: Element
 
-### **2. getAllGun / getAllMelee / getAllThrowable/ getAllSpecial**
-```java
-List<Weapon> getAllGun()
-List<Weapon> getAllMelee()
-List<Weapon> getAllThrowable()
-List<Weapon> getAllSpecial()
-```
-- **Mô tả**: Lấy thông tin tất cả vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng trên bản đồ.
-- **Tham số**: Không có
-- **Trả về**: 
-  - `List<Weapon>`: Danh sách vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng
-
-### **3. getListWeapons**
-```java
-List<Weapon> getListWeapons()
-```
-- **Mô tả**: Lấy thông tin tất cả vũ khí trên bản đồ.
-- **Tham số**: Không có
-- **Trả về**: 
-  - `List<Weapon>`: Danh sách vũ khí
-
 ### **4. getMapSize**
 ```java
 int getMapSize()
@@ -52,6 +31,27 @@ int getSafeZone()
 - **Tham số**: Không có
 - **Trả về**: 
   - `int`: bán kính vùng an toàn của map
+
+### **3. getListWeapons**
+```java
+List<Weapon> getListWeapons()
+```
+- **Mô tả**: Lấy thông tin tất cả vũ khí trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Weapon>`: danh sách vũ khí
+
+### **2. getAllGun / getAllMelee / getAllThrowable/ getAllSpecial**
+```java
+List<Weapon> getAllGun()
+List<Weapon> getAllMelee()
+List<Weapon> getAllThrowable()
+List<Weapon> getAllSpecial()
+```
+- **Mô tả**: Lấy thông tin tất cả vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Weapon>`: danh sách vũ khí loại `Gun` / `Melee` / `Throwable` / `Special` tương ứng
 
 ### **6. getListEnemies**
 ```java
@@ -87,7 +87,7 @@ List<Obstacle> getListObstaclesByTag(String tag)
 - **Mô tả**: Lấy thông tin về tất cả `Obstacle`(vật cản) trên bản đồ theo mỗi loại thuộc tính của vật cản.
 - **Tham số**: `tag`:  Thẻ thuộc tính: `"DESTRUCTIBLE"`, `"TRAP"`, `"CAN_GO_THROUGH"`, `"CAN_SHOOT_THROUGH"`, `"PULLABLE_ROPE"`, `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
 - **Trả về**: 
-  - `List<Obstacle>`: danh sách vật cản
+  - `List<Obstacle>`: danh sách vật cản theo thuộc tính tương ứng
 
 ### **10. getListHealingItems**
 ```java
