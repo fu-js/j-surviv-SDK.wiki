@@ -145,9 +145,9 @@ String getID()
 
 ### **2. getInventory**
 ```java
-Inventory getInventory()
+List<ItemData> getInventory()
 ```
-- **Mô tả**: Lấy ra inventory của người chơi.
+- **Mô tả**: Lấy ra danh sách Item trong inventory của người chơi.
 
 ### **3. getCanBeSeenBy**
 ```java
@@ -163,7 +163,7 @@ int getScore()
 
 ### **5. getHealth**
 ```java
-int getHealth()
+Float getHealth()
 ```
 - **Mô tả**: Lấy ra số máu hiện tại của người chơi.
 
