@@ -1,4 +1,4 @@
-- **Package**: `jsclub.codefest2024.sdk.model`
+- **Package**: `jsclub.codefest.sdk.model`
 
 - **Mô tả**: Class chứa các method sử dụng để người chơi lấy, cập nhật thông tin của map.
 
@@ -20,13 +20,13 @@ Inventory(List<ItemData> items)
 ```java
 Weapon getGun()
 ```
-- **Mô tả**: Lấy vũ khí súng hiện tại của người chơi.
+- **Mô tả**: Lấy thông tin vũ khí súng hiện tại của người chơi.
 - **Tham số**: không có
 - **Trả về**: không có
 ```java
 Weapon getMelee()
 ```
-- **Mô tả**: Lấy vũ khí cận chiến hiện tại.
+- **Mô tả**: Lấy thông tin vũ khí cận chiến hiện tại.
 - **Tham số**: không có
 - **Trả về**: không có
 
@@ -34,11 +34,19 @@ Weapon getMelee()
 ```java
 Weapon getThrowable()
 ```
-- **Mô tả**: Lấy danh sách thông tin vũ khí dạng ném `throwable` trong kho đồ.
+- **Mô tả**: Lấy thông tin vũ khí dạng ném `throwable` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **4. getListHealingItem**
+### **4. getSpecial**
+```java
+Weapon getSpecial()
+```
+- **Mô tả**: Lấy thông tin vũ khí dạng đặc biệt `special` trong kho đồ.
+- **Tham số**: không có
+- **Trả về**: không có
+
+### **5. getListHealingItem**
 ```java
 List<HealingItem> getListHealingItem()
 ```
@@ -46,10 +54,20 @@ List<HealingItem> getListHealingItem()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **5. getListArmor**
+### **6. getHelmet**
 ```java
-List<Armor> getListArmor()
+Helmet getHelmet()
+```java
+Helmet getHelmet()
 ```
-- **Mô tả**: Lấy danh sách thông tin trang bị (`armor`) trong kho đồ.
+- **Mô tả**: Lấy thông tin trang bị (`helmet`) trong kho đồ.
+- **Tham số**: không có
+- **Trả về**: không có
+
+### **6. getArmor**
+```java
+Armor getArmor()
+```
+- **Mô tả**: Lấy thông tin trang bị (`armor`) trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
