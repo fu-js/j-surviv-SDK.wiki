@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" src="https://scontent.fsgn14-1.fna.fbcdn.net/v/t39.30808-6/454895669_1018410123621576_169797688962045743_n.png?_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeHf_jAWkklZCrG8G2SpTv-pefZBf5_L6m159kF_n8vqbdaRuAFX6lk5KGaaSoL1y1m85QISwFPrgBwYcC9rDEvB&_nc_ohc=I4GEHHcINhkQ7kNvgH8b40U&_nc_ht=scontent.fsgn14-1.fna&oh=00_AYBGRJemUHGQAbGkHHuzUt25Ah5p-i_S-3vQCok10k6BtQ&oe=66D36702" alt="icon"></p>
+<p align="center"><img width="100%" src="cover.png" alt="icon"></p>
 <h2 align="center">Codefest 2025 - SDK</h2>
 
 
@@ -8,7 +8,7 @@
 
 🔺 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟓 đã bắt đầu.
 
-**Codefest 2025 - SDK là SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2025.**
+**Codefest 2025 - SDK (Software Development Kit) - bộ công cụ hỗ trợ thí sinh tham gia Codefest 2025.**
 
 **Các chức năng chính:**
 
@@ -18,4 +18,4 @@
  
 **Tài liệu:**
 *  [Getting-Started](https://github.com/fu-js/j-surviv-SDK/wiki/Getting-Started) - Hướng dẫn cài đặt và kết nối.
-*  [API-Specification](./API-Specification) - Tài liệu đặc tả các method SDK cung cấp.
+*  [API-Specification](./API-Specification) - Tài liệu đặc tả các method do SDK cung cấp.
