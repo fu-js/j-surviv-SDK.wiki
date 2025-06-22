@@ -5,5 +5,5 @@ Tài liệu này liệt kê tổng quan về tất cả các class và method đ
 * [GameMap](https://github.com/fu-js/j-surviv-SDK/wiki/GameMap) - đại diện cho các thông tin trên map
 * [Inventory](https://github.com/fu-js/j-surviv-SDK/wiki/Inventory) - đại diện cho các thông tin kho đồ
 * [Entity](https://github.com/fu-js/j-surviv-SDK/wiki/Entity) - các thực thể có trên map
-* [PathUtils](https://github.com/fu-js/j-surviv-SDK/wiki/PathUtils) - các thuật toán util hỗ trợ người chơi
+* [PathUtils](https://github.com/fu-js/j-surviv-SDK/wiki/PathUtils) - các thuật toán utils hỗ trợ người chơi
 

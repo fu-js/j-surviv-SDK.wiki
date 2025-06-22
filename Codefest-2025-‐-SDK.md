@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" src="./asset/cover.png" alt="icon"></p>
+<p align="center"><img width="100%" src="https://scontent.fsgn2-6.fna.fbcdn.net/v/t39.30808-6/505077188_1257126759749910_8458679362910914362_n.png?_nc_cat=111&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeEhqw3Hh2iaknSvr2PTjUFabOChIejx_dJs4KEh6PH90kFO9DEmKhPi0WMf72DgkqqJmaXm4hDnFf6tb2VG-gvo&_nc_ohc=sAi6hMQfD_AQ7kNvwEd-LAm&_nc_oc=AdnjMJdH9vicFFGR1QVTcJl-qdbl74E_glFcUfsNKL7wwo8_y8ll6ZyfpeERCPpsr2yxJXuEEZqRSmdnze0OGZaL&_nc_zt=23&_nc_ht=scontent.fsgn2-6.fna&_nc_gid=orId-rGV0wVdsImGfbNQzw&oh=00_AfNUmOeW1Ey6a5R7BXvz5soUVrWASazRCAjU9J2vuzlywA&oe=685DBCE0" alt="icon"></p>
 <h2 align="center">CODEFEST 2025 - SDK</h2>
 
 
