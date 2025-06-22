@@ -1,7 +1,7 @@
 # Các lỗi phổ biến thường gặp
 ***
 
-### 1. Lỗi JDK
+## 1. Lỗi JDK
 - **Mô tả:** Không run được code copy từ Getting Started.
 - **Minh họa:**
 ![image](https://github.com/user-attachments/assets/2efec62b-23d9-4b7b-911d-b19f7e41cd05)
@@ -9,7 +9,7 @@
 
 ***
 
-### 2. Lỗi chưa import
+## 2. Lỗi chưa import
 - **Mô tả:** Bị đỏ code copy từ Getting Started.
 - **Minh họa:**
 ![image](https://github.com/user-attachments/assets/28ea1c9d-cae4-4282-a534-e21a7cac814a)
