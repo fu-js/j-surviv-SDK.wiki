@@ -44,21 +44,23 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Copy đoạn code sau paste vào file Main.java trong Project của bạn
 
 ```java
+package jsclub.codefest.sdk;
+
+
 import io.socket.emitter.Emitter;
-import jsclub.codefest2024.sdk.model.GameMap;
-import jsclub.codefest2024.sdk.Hero;
+import jsclub.codefest.sdk.model.GameMap;
 
 import java.io.IOException;
 
 public class Main {
     private static final String SERVER_URL = "https://cf-server.jsclub.dev";
     private static final String GAME_ID = "";
-    private static final String PLAYER_NAME = "top1";
-    private static final String PLAYER_KEY = "";
+    private static final String PLAYER_NAME = "";
+    private static final String SECRET_KEY = "";
 
 
     public static void main(String[] args) throws IOException {
-        Hero hero = new Hero(GAME_ID, PLAYER_NAME, PLAYER_KEY);
+        Hero hero = new Hero(GAME_ID, PLAYER_NAME, SECRET_KEY);
 
         Emitter.Listener onMapUpdate = new Emitter.Listener() {
             @Override
@@ -66,8 +68,7 @@ public class Main {
 
                 GameMap gameMap = hero.getGameMap();
                 gameMap.updateOnUpdateMap(args[0]);
-
-
+                
             }
         };
 
@@ -75,66 +76,38 @@ public class Main {
         hero.start(SERVER_URL);
     }
 }
-
 ```
 
 - Sau đó mở game lên, giao diện của game sẽ như này
 
-![Screenshot 2024-09-03 002228](https://github.com/user-attachments/assets/86fb03af-9749-4274-89b6-b818ccd44d6f)
+![image](https://github.com/user-attachments/assets/85efc145-b836-4a1a-8997-a575222ba771)
 
-- Lúc này trên màn hình sẽ có game ID, lúc này là 142450
+
+- Lúc này trên màn hình sẽ có game ID, lúc này là 189926
 Sau đó bạn sẽ nhập game id vào code trong file main của bạn
 
 ```
-private static final String GAME_ID = "142450"; 
+private static final String GAME_ID = "189926"; 
+```
+
+- Bộ phận kĩ thuật sẽ cung cấp cho các đội chơi SECRET_KEY cho từng con bot, bạn nhập vào phần tương ứng trong code
+
+```
+    private static final String SECRET_KEY = "sk-Yu2qic6FRMi5tcbq1gBURQ:Zao4Qj0IXS2son7Mhr1BKakHPpDE-WcvpDxA0rw2Ib2lA8HxXEU5H25ddwJ3-tflgukbmw3R6glzQIfZU7TF_w";
 ```
 
 - Sau đó bạn run Project
 
-![Screenshot 2024-09-03 002531](https://github.com/user-attachments/assets/b0417213-6ac3-4b72-a184-7e751e8a9c4c)
+![image](https://github.com/user-attachments/assets/886b0158-780a-4317-a019-3dd3bcb7eb7f)
 
 
 - Project sẽ log ra connected to server, lúc này bạn đã thành công connect to server
 
 - Lúc này trong game sẽ hiện lên người chơi với tên tương ứng trong code
 
-![Screenshot 2024-09-03 002549](https://github.com/user-attachments/assets/116d86ef-5b31-4510-9361-714eb1114297)
+![image](https://github.com/user-attachments/assets/d578a27b-0746-4ff4-9a0f-23da7f335162)
 
 ## Bước 5: Chạy thử bot
-- Như bạn đã biết đoạn code ở bước 4 để kết nối vào game
-
-```java
-import io.socket.emitter.Emitter;
-import jsclub.codefest2024.sdk.model.GameMap;
-import jsclub.codefest2024.sdk.Hero;
-
-import java.io.IOException;
-
-public class Main {
-    private static final String SERVER_URL = "https://cf-server.jsclub.dev";
-    private static final String GAME_ID = "168470";
-    private static final String PLAYER_NAME = "top1";
-    private static final String PLAYER_KEY = "";
-
-    public static void main(String[] args) throws IOException {
-        Hero hero = new Hero(GAME_ID, PLAYER_NAME, PLAYER_KEY);
-
-        Emitter.Listener onMapUpdate = new Emitter.Listener() {
-            @Override
-            public void call(Object... args) {
-
-                GameMap gameMap = hero.getGameMap();
-                gameMap.updateOnUpdateMap(args[0]);
-
-
-            }
-        };
-
-        hero.setOnMapUpdate(onMapUpdate);
-        hero.start(SERVER_URL);
-    }
-}
-```
 
 - Để chắc chắn con bot của bạn có thể thực hiện hành động trong game, mình sẽ thử cho nó đi lấy súng
 - Sử dụng if-else để nó sẽ là mỗi condition(step) thực hiện một action
