@@ -31,3 +31,10 @@
 
 ## 5. Người chơi có thể chơi mà không cần code không?
 - Game không hỗ trợ tính năng chơi bằng tay cầm hoặc bộ điều khiển khác.
+
+## 6. Làm thế nào để test được nhiều user
+- **Mô tả:** Team muốn thêm các bot khác vào để test nhưng ko xác thực được.
+- **Giải pháp:** Để dùng các test user, các Bot này cần có SECRET_KEY khác nhau và sẽ được BTC gửi đến cho các đội thi.
+Ví dụ
+```
+private static final String SECRET_KEY = "";
