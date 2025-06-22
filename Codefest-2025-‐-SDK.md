@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" src="cover.png" alt="icon"></p>
+<p align="center"><img width="100%" src="./asset/cover.png" alt="icon"></p>
 <h2 align="center">CODEFEST 2025 - SDK</h2>
 
 
