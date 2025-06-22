@@ -25,7 +25,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Nếu không thấy bạn có thể chọn **Setting** ở góc trên phải màn hình và chọn **Project Structure**
 
 ![Screenshot 2024-08-23 120831](https://github.com/user-attachments/assets/ef8447e9-3c47-4842-9b4d-5a122f73a96c)
-- Cửa sổ mới sẽ mở ra, sau đó bạn chọn mục **Modules** -> ***Dependencies*
+- Cửa sổ mới sẽ mở ra, sau đó bạn chọn mục **Modules** -> **Dependencies**
 
 ![image](https://github.com/user-attachments/assets/e67e029c-e6e7-4e2a-bd6a-cb3905540bf6)
 - Chọn dấu **+** ở trên chữ **Exp…** và chọn **JARs or Directories**
@@ -34,7 +34,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Chọn file **CodeFest.jar** bạn vừa tải về trong folder Downloads sau đó chọn **OK**
 
 ![Screenshot 2024-08-23 121601](https://github.com/user-attachments/assets/1f508f11-3ce1-4702-b0a8-7ae1af35ce28)
-- Sau đó bạn sẽ thêm được file jar vào trong project, bạn chọn **Apply **sau đó **OK**
+- Sau đó bạn sẽ thêm được file jar vào trong project, bạn chọn **Apply** sau đó **OK**
 
 ![Screenshot 2024-08-23 121714](https://github.com/user-attachments/assets/58fd0638-4480-4331-8b9e-2bfc51b727b9)
 - Khi này bạn đã thêm file jar thành công
