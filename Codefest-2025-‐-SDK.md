@@ -1,5 +1,5 @@
 <p align="center"><img width="100%" src="cover.png" alt="icon"></p>
-<h2 align="center">Codefest 2025 - SDK</h2>
+<h2 align="center">CODEFEST 2025 - SDK</h2>
 
 
 🌀 Đến với cuộc hành trình 𝐂𝐎𝐃𝐄𝐅𝐄𝐒𝐓 𝟐𝟎𝟐𝟓 lần này, người tham gia có cơ hội trở thành thành viên của đội thám hiểm, giải mã mê cung ảo nơi các dòng mã không còn logic cố định, mà biến đổi theo lựa chọn và cảm xúc của người chơi. Tương tác với những “bẫy thử thách” được thiết kế như một mê cung siêu hình, nơi công nghệ là con dao hai lưỡi, vừa là chìa khóa, vừa có thể là chiếc còng tay. Và hơn hết là đc cùng đồng đội vượt qua các tầng thử thách trí tuệ, sinh tồn, suy luận và phối hợp, để khám phá sự thật đang bị phong ấn giữa ký ức cổ xưa và dữ liệu hiện đại.
