@@ -7,17 +7,17 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 
 ![Screenshot 2024-08-23 112420](https://github.com/user-attachments/assets/c8d12d4e-854b-41ad-bea3-a067b98ada6d)
 
-- Download file Codefest2024.jar (là một file java chứa các thư viện có sẵn để hỗ trợ cho người chơi code) : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v1.7)
+- Download file Codefest.jar (là một file java chứa các thư viện có sẵn để hỗ trợ cho người chơi code) : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v1.7)
 ## Bước 2: Tạo Project
 - Mở Intellij vừa dược tải về, chọn New Project
 
-![Screenshot 2024-08-23 114342](https://github.com/user-attachments/assets/0235b7ab-cda2-4624-a04f-9bbee9c9e63b)
+![image](https://github.com/user-attachments/assets/af37d58c-d1b6-4138-a36b-d091d4d0e021)
 - Đặt tên cho Project và bấm nút **Create**, lưu ý hãy chọn phiên bản JDK từ 20 trở lên
 
-![Screenshot 2024-08-23 114655](https://github.com/user-attachments/assets/defec88c-b7cc-4df2-85c7-272622d56a4f)
+![image](https://github.com/user-attachments/assets/396d064d-f362-456e-9358-5f7b4a42e2a5)
 - Khi này bạn sẽ được giao diện của Project 
 
-![Screenshot 2024-08-23 114830](https://github.com/user-attachments/assets/d840f5db-1c03-4018-88e6-958c84c60097)
+![image](https://github.com/user-attachments/assets/5338b094-c5b4-4d92-abb3-fd42019c87d2)
 ## Bước 3: Import file jar
 - Ở góc trên bên trái màn hình chọn **Menu** sau đó chọn mục **Project Structure**
 
@@ -25,9 +25,9 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Nếu không thấy bạn có thể chọn **Setting** ở góc trên phải màn hình và chọn **Project Structure**
 
 ![Screenshot 2024-08-23 120831](https://github.com/user-attachments/assets/ef8447e9-3c47-4842-9b4d-5a122f73a96c)
-- Cửa sổ mới sẽ mở ra, sau đó bạn chọn mục **Modules**
+- Cửa sổ mới sẽ mở ra, sau đó bạn chọn mục **Modules** -> ***Dependencies*
 
-![Screenshot 2024-08-23 121319](https://github.com/user-attachments/assets/54241b8d-d4d8-45eb-86e9-d383a00300f4)
+![image](https://github.com/user-attachments/assets/e67e029c-e6e7-4e2a-bd6a-cb3905540bf6)
 - Chọn dấu **+** ở trên chữ **Exp…** và chọn **JARs or Directories**
 
 ![Screenshot 2024-08-23 121348](https://github.com/user-attachments/assets/f093332b-6eea-42ba-89b9-54a900e2bde3)
