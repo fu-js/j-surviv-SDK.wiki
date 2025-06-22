@@ -30,16 +30,16 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 ![image](https://github.com/user-attachments/assets/e67e029c-e6e7-4e2a-bd6a-cb3905540bf6)
 - Chọn dấu **+** ở trên chữ **Exp…** và chọn **JARs or Directories**
 
-![Screenshot 2024-08-23 121348](https://github.com/user-attachments/assets/f093332b-6eea-42ba-89b9-54a900e2bde3)
+![image](https://github.com/user-attachments/assets/5e2910cd-745d-429a-b250-9f60fae5085b)
 - Chọn file **CodeFest.jar** bạn vừa tải về trong folder Downloads sau đó chọn **OK**
 
-![Screenshot 2024-08-23 121601](https://github.com/user-attachments/assets/1f508f11-3ce1-4702-b0a8-7ae1af35ce28)
+![image](https://github.com/user-attachments/assets/99ba7701-e3bb-4b18-80b4-4795b0e141dc)
 - Sau đó bạn sẽ thêm được file jar vào trong project, bạn chọn **Apply** sau đó **OK**
 
-![Screenshot 2024-08-23 121714](https://github.com/user-attachments/assets/58fd0638-4480-4331-8b9e-2bfc51b727b9)
+![image](https://github.com/user-attachments/assets/f47bec2a-2ab5-4484-9afa-c88575b3ac54)
 - Khi này bạn đã thêm file jar thành công
 
-![Screenshot 2024-08-23 121840](https://github.com/user-attachments/assets/f9b8a629-3dfc-4f94-9c8c-3e6b720fc903)
+![image](https://github.com/user-attachments/assets/82686637-a87c-4ad6-a2d3-41d439dda669)
 ## Bước 4: Connect server
 - Copy đoạn code sau paste vào file Main.java trong Project của bạn
 
