@@ -19,3 +19,4 @@
 **Tài liệu:**
 *  [Getting-Started](https://github.com/fu-js/j-surviv-SDK/wiki/Getting-Started) - Hướng dẫn cài đặt và kết nối.
 *  [API-Specification](./API-Specification) - Tài liệu đặc tả các method do SDK cung cấp.
+*  [Release](https://github.com/fu-js/j-surviv-SDK/releases/tag/v2.0) - Phiên bản release mới nhất của SDK.
