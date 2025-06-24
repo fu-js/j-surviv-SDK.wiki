@@ -143,29 +143,17 @@ String getID()
 ```
 - **Mô tả**: Lấy ra ID của người chơi.
 
-### **2. getCanBeSeenBy**
-```java
-List<String> getCanBeSeenBy()
-```
-- **Mô tả**: Lấy ra danh sách ID player có thể nhìn thấy người chơi này.
-
-### **3. getScore**
+### **2. getScore**
 ```java
 int getScore()
 ```
 - **Mô tả**: Lấy ra số điểm hiện tại của người chơi.
 
-### **4. getHealth**
+### **3. getHealth**
 ```java
 Float getHealth()
 ```
 - **Mô tả**: Lấy ra số máu hiện tại của người chơi.
-
-### **5. getEffects**
-```java
-List<Effect> getEffects()
-```
-- **Mô tả**: Lấy ra danh sách hiệu ứng đang áp dụng lên người chơi.
 
 # Enemy
 ### **1. getDamage**
