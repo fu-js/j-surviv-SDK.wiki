@@ -91,7 +91,7 @@ private static final String GAME_ID = "189926";
 - Bộ phận kĩ thuật sẽ cung cấp cho các đội chơi SECRET_KEY cho từng con bot, bạn nhập vào phần tương ứng trong code
 
 ```
-    private static final String SECRET_KEY = "sk-Yu2qic6FRMi5tcbq1gBURQ:Zao4Qj0IXS2son7Mhr1BKakHPpDE-WcvpDxA0rw2Ib2lA8HxXEU5H25ddwJ3-tflgukbmw3R6glzQIfZU7TF_w";
+    private static final String SECRET_KEY = "key_duoc_cap";
 ```
 
 - Sau đó bạn run Project
