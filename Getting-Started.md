@@ -7,7 +7,7 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 
 ![Screenshot 2024-08-23 112420](https://github.com/user-attachments/assets/c8d12d4e-854b-41ad-bea3-a067b98ada6d)
 
-- Download file Codefest.jar (là một file java chứa các thư viện có sẵn để hỗ trợ cho người chơi code) : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases/tag/v2.0)
+- Download file Codefest.jar từ bản release mới nhất `latest` (là một file java chứa các thư viện có sẵn để hỗ trợ cho người chơi code) : [Download Jar](https://github.com/fu-js/j-surviv-SDK/releases)
 ## Bước 2: Tạo Project
 - Mở Intellij vừa dược tải về, chọn New Project
 
