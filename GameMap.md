@@ -75,25 +75,25 @@ List<Ally> getListAllies()
 ```java
 List<Obstacle> getListObstaclesInit()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) cố định trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Obstacle` và `Trap` cố định trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<Obstacle>`: danh sách vật cản
+  - `List<Obstacle>`: danh sách obstacle
 
 ### **9. getListObstaclesUpdate**
 ```java
 List<Obstacle> getListObstaclesUpdate()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) di động trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả `Obstacle` không cố định trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<Obstacle>`: danh sách vật cản
+  - `List<Obstacle>`: danh sách obstacle
 
 ### **10. getListChests**
 ```java
 List<Obstacle> getListChests()
 ```
-- **Mô tả**: Lấy thông tin tất cả rương trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Chess` trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách rương
@@ -102,7 +102,7 @@ List<Obstacle> getListChests()
 ```java
 List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả bẫy trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Trap` không cố định trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách bẫy
@@ -111,7 +111,7 @@ List<Obstacle> getListTraps()
 ```java
 List<Obstacle> getObstaclesByTag(String tag)
 ```
-- **Mô tả**: Lấy thông tin về tất cả `Obstacle`(vật cản) trên bản đồ theo mỗi loại thuộc tính của vật cản.
+- **Mô tả**: Lấy thông tin về tất cả Obstacle trên bản đồ theo mỗi loại thuộc tính của nó.
 - **Tham số**: `tag`:  Thẻ thuộc tính: 
   - `"DESTRUCTIBLE"`
   - `"TRAP"`
@@ -120,7 +120,7 @@ List<Obstacle> getObstaclesByTag(String tag)
   - `"PULLABLE_ROPE"`
   - `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
 - **Trả về**: 
-  - `List<Obstacle>`: danh sách vật cản theo thuộc tính tương ứng
+  - `List<Obstacle>`: danh sách obstacle theo thuộc tính tương ứng
 
 ### **13. getListHealingItems**
 ```java
