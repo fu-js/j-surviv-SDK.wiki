@@ -114,9 +114,10 @@ private static final String GAME_ID = "189926";
 - Lúc đấy toàn bộ code của bạn sẽ như này
 
 ```java
-package jsclub.codefest.sdk;
+
 
 import io.socket.emitter.Emitter;
+import jsclub.codefest.sdk.Hero;
 import jsclub.codefest.sdk.algorithm.PathUtils;
 import jsclub.codefest.sdk.base.Node;
 import jsclub.codefest.sdk.model.GameMap;
