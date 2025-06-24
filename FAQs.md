@@ -27,10 +27,11 @@
 ***
 
 ## 4. Lỗi Not Connected?
-- **Mô tả:** bot không join được game dù id đã nhập đúng, góc trên bên phải game có chữ "Not connected"
+- **Mô tả:** Bot không join được game dù id đã nhập đúng, góc trên bên phải game có chữ "Not connected"
 - **Minh hoạ:**
-
-- **Giải pháp:** check lại mạng của máy chạy game(yêu cầu máy có mạng), nếu vẫn có mạng thì cần đổi wifi khác hoặc bật vpn (1.1.1.1) sau đó chạy lại game (có chữ connected thì đã thành công)
+ 
+![image](https://github.com/user-attachments/assets/ce269170-a124-4d80-9356-dc6dab5f3048)
+- **Giải pháp:** Check lại mạng của máy chạy game(yêu cầu máy có mạng), nếu vẫn có mạng thì cần đổi wifi khác hoặc bật vpn (1.1.1.1) sau đó chạy lại game (có chữ connected thì đã thành công)
 
 ## 5. Có thể pause game không?
 - Người chơi có thể bấm phím "esc" để pause và tiếp tục game.
