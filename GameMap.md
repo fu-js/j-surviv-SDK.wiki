@@ -139,3 +139,12 @@ Player getCurrentPlayer()
 - **Tham số**: Không có
 - **Trả về**: 
   - `Player`: thông tin người chơi 
+
+### **15. getHeroInventory**
+```java
+Inventory getHeroInventory()
+```
+- **Mô tả**: Lấy thông tin kho đồ của người chơi.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `Inventory`: Inventory của người chơi
