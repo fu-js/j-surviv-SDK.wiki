@@ -27,7 +27,7 @@
 ***
 
 ## 4. Có thể pause game không?
-- Game hiện tại không hỗ trợ tính năng pause game.
+- Người chơi có thể bấm phím "esc" để pause và tiếp tục game.
 
 ## 5. Người chơi có thể chơi mà không cần code không?
 - Game không hỗ trợ tính năng chơi bằng tay cầm hoặc bộ điều khiển khác.
