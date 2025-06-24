@@ -26,15 +26,23 @@
 
 ***
 
-## 4. Có thể pause game không?
+## 4. Lỗi Not Connected?
+- **Mô tả:** bot không join được game dù id đã nhập đúng, góc trên bên phải game có chữ "Not connected"
+- **Minh hoạ:**
+
+- **Giải pháp:** check lại mạng của máy chạy game(yêu cầu máy có mạng), nếu vẫn có mạng thì cần đổi wifi khác hoặc bật vpn (1.1.1.1) sau đó chạy lại game (có chữ connected thì đã thành công)
+
+## 5. Có thể pause game không?
 - Người chơi có thể bấm phím "esc" để pause và tiếp tục game.
 
-## 5. Người chơi có thể chơi mà không cần code không?
+## 6. Người chơi có thể chơi mà không cần code không?
 - Game không hỗ trợ tính năng chơi bằng tay cầm hoặc bộ điều khiển khác.
 
-## 6. Làm thế nào để test được nhiều user
+## 7. Làm thế nào để test được nhiều user
 - **Mô tả:** Team muốn thêm các bot khác vào để test trong cùng 1 game.
 - **Giải pháp:** Để dùng các test user, các Bot này cần có SECRET_KEY khác nhau và sẽ được BTC gửi đến cho các đội thi.
 Ví dụ
 ```
 private static final String SECRET_KEY = "";
+
+
