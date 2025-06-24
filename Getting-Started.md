@@ -53,7 +53,7 @@ import jsclub.codefest.sdk.model.GameMap;
 import java.io.IOException;
 
 public class Main {
-    private static final String SERVER_URL = "https://cf-server.jsclub.dev";
+    private static final String SERVER_URL = "https://cf25-server-staging.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "";
     private static final String SECRET_KEY = "";
