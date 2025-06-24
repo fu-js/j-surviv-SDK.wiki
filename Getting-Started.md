@@ -191,7 +191,7 @@ class MapUpdateListener implements Emitter.Listener {
     }
 
     private List<Node> getNodesToAvoid(GameMap gameMap) {
-        List<Node> nodes = new ArrayList<>(gameMap.getListObstacleInit());
+        List<Node> nodes = new ArrayList<>(gameMap.getListObstaclesInit());
 
         nodes.removeAll(gameMap.getObstaclesByTag("CAN_GO_THROUGH"));
         nodes.addAll(gameMap.getOtherPlayerInfo());
