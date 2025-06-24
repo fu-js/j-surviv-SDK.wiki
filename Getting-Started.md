@@ -51,7 +51,7 @@ import jsclub.codefest.sdk.Hero;
 import java.io.IOException;
 
 public class Main {
-    private static final String SERVER_URL = "https://cf25-server-staging.jsclub.dev";
+    private static final String SERVER_URL = "https://cf25-server.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "";
     private static final String SECRET_KEY = "*secret-key được BTC cung cấp";
@@ -127,7 +127,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
-    private static final String SERVER_URL = "https://cf25-server-staging.jsclub.dev";
+    private static final String SERVER_URL = "https://cf25-server.jsclub.dev";
     private static final String GAME_ID = "195838";
     private static final String PLAYER_NAME = "";
     private static final String SECRET_KEY = "*secret-key được BTC cung cấp*";
