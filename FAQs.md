@@ -44,6 +44,6 @@
 - **Giải pháp:** Để dùng các test user, các Bot này cần có SECRET_KEY khác nhau và sẽ được BTC gửi đến cho các đội thi.
 Ví dụ
 ```
-private static final String SECRET_KEY = "";
+private static final String SECRET_KEY = "*secretkey do BTC cung cấp*";
 
 
