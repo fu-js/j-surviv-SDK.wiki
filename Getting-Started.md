@@ -129,7 +129,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
-    private static final String SERVER_URL = "https://cf25-server-staging.jsclub.dev/";
+    private static final String SERVER_URL = "https://cf25-server-staging.jsclub.dev";
     private static final String GAME_ID = "195838";
     private static final String PLAYER_NAME = "lily";
     private static final String SECRET_KEY = "sk--548ZnIYTk6CR2B-GPJgng:EQVVcoJMz-Buk0lgIej9IbH7ORwV4gTgfIJAGZyIuTGBD8aJwrLyDvVqv8b5hcy4_GWcPOtra5qPWNtxp3okgg";
