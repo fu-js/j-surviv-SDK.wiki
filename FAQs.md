@@ -27,7 +27,7 @@
 ***
 
 ## 4. Lỗi Not Connected?
-- **Mô tả:** Bot không join được game dù id đã nhập đúng, góc trên bên phải game có chữ "Not connected"
+- **Mô tả:** Bot không join được game dù id đã nhập đúng, góc trên bên phải game có chữ "Not connected".
 - **Minh hoạ:**
  
 ![image](https://github.com/user-attachments/assets/ce269170-a124-4d80-9356-dc6dab5f3048)
