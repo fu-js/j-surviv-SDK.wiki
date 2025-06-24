@@ -44,11 +44,9 @@ Tài liệu này mô tả các bước cài đặt game & chạy SDK để kết
 - Copy đoạn code sau paste vào file Main.java trong Project của bạn
 
 ```java
-package jsclub.codefest.sdk;
-
-
 import io.socket.emitter.Emitter;
 import jsclub.codefest.sdk.model.GameMap;
+import jsclub.codefest.sdk.Hero;
 
 import java.io.IOException;
 
