@@ -147,4 +147,13 @@ Inventory getHeroInventory()
 - **Mô tả**: Lấy thông tin kho đồ của người chơi.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `Inventory`: Inventory của người chơi
+  - `Inventory`: Inventory người chơi
+
+### **16. getHeroEffect**
+```java
+List<Effect> getHeroEffect()
+```
+- **Mô tả**: Lấy thông tin hiệu ứng đang áp dụng lên người chơi.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Effect>`: danh sách hiệu ứng
