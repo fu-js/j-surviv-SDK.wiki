@@ -71,18 +71,45 @@ List<Ally> getListAllies()
 - **Trả về**: 
   - `List<Ally>`: danh sách đồng minh
 
-### **8. getListObstacles**
+### **8. getListObstaclesInit**
 ```java
-List<Obstacle> getListObstacles()
+List<Obstacle> getListObstaclesInit()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) gồm chướng ngại vật, bẫy và rương trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) cố định trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản
 
-### **9. getListObstaclesByTag**
+### **9. getListObstaclesUpdate**
 ```java
-List<Obstacle> getListObstaclesByTag(String tag)
+List<Obstacle> getListObstaclesUpdate()
+```
+- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) di động trên bản đồ
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Obstacle>`: danh sách vật cản
+
+### **10. getListChests**
+```java
+List<Obstacle> getListChests()
+```
+- **Mô tả**: Lấy thông tin tất cả rương trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Obstacle>`: danh sách rương
+
+### **11. getListTraps**
+```java
+List<Obstacle> getListTraps()
+```
+- **Mô tả**: Lấy thông tin tất cả bẫy trên bản đồ.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Obstacle>`: danh sách bẫy
+
+### **12. getObstaclesByTag**
+```java
+List<Obstacle> getObstaclesByTag(String tag)
 ```
 - **Mô tả**: Lấy thông tin về tất cả `Obstacle`(vật cản) trên bản đồ theo mỗi loại thuộc tính của vật cản.
 - **Tham số**: `tag`:  Thẻ thuộc tính: 
@@ -95,7 +122,7 @@ List<Obstacle> getListObstaclesByTag(String tag)
 - **Trả về**: 
   - `List<Obstacle>`: danh sách vật cản theo thuộc tính tương ứng
 
-### **10. getListHealingItems**
+### **13. getListHealingItems**
 ```java
 List<HealingItem> getListHealingItems()
 ```
@@ -104,7 +131,7 @@ List<HealingItem> getListHealingItems()
 - **Trả về**: 
   - `List<HealingItem>`: danh sách vật phẩm chữa bệnh
 
-### **11. getListArmors**
+### **14. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
@@ -113,7 +140,7 @@ List<Armor> getListArmors()
 - **Trả về**: 
   - `List<Armor>`: danh sách trang bị
 
-### **12. getListBullets**
+### **15. getListBullets**
 ```java
 List<Bullet> getListBullets()
 ```
@@ -122,7 +149,7 @@ List<Bullet> getListBullets()
 - **Trả về**: 
   - `List<Bullet>`: danh sách đạn 
 
-### **13. getOtherPlayerInfo**
+### **16. getOtherPlayerInfo**
 ```java
 List<Player> getOtherPlayerInfo()
 ```
@@ -131,7 +158,7 @@ List<Player> getOtherPlayerInfo()
 - **Trả về**: 
   - `List<Player>`: danh sách người chơi 
 
-### **14. getCurrentPlayer**
+### **17. getCurrentPlayer**
 ```java
 Player getCurrentPlayer()
 ```
@@ -140,7 +167,7 @@ Player getCurrentPlayer()
 - **Trả về**: 
   - `Player`: thông tin người chơi 
 
-### **15. getHeroInventory**
+### **18. getHeroInventory**
 ```java
 Inventory getHeroInventory()
 ```
@@ -149,7 +176,7 @@ Inventory getHeroInventory()
 - **Trả về**: 
   - `Inventory`: Inventory người chơi
 
-### **16. getHeroEffect**
+### **19. getHeroEffect**
 ```java
 List<Effect> getHeroEffect()
 ```
