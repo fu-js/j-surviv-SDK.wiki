@@ -86,7 +86,7 @@ List<Obstacle> getListIndestructibles()
 List<Obstacle> getListChests()
 List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả vật cản theo từng loại tương ứng `indestructible`/ `chest`/ `trap` trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả vật cản theo từng loại tương ứng `Indestructible`/ `Chest`/ `Trap` trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
