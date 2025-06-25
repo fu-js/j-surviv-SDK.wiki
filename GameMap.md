@@ -111,7 +111,7 @@ List<Obstacle> getListTraps()
 ```java
 List<Obstacle> getObstaclesByTag(String tag)
 ```
-- **Mô tả**: Lấy thông tin về tất cả Obstacle trên bản đồ theo mỗi loại thuộc tính của nó.
+- **Mô tả**: Lấy thông tin về tất cả Obstacle không cố định trên bản đồ theo mỗi loại thuộc tính của nó.
 - **Tham số**: `tag`:  Thẻ thuộc tính: 
   - `"DESTRUCTIBLE"`
   - `"TRAP"`
