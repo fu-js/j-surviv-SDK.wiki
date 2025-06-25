@@ -75,39 +75,23 @@ List<Ally> getListAllies()
 ```java
 List<Obstacle> getListObstacles()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle` trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Obstacle` (vật cản) trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
 
-### **9. getListIndestructibles**
+### **9. getListIndestructibles/ getListChests/ getListTraps**
 ```java
 List<Obstacle> getListIndestructibles()
+List<Obstacle> getListChests()
+List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle` không thể phá huỷ trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) theo từng loại gồm không thể phá huỷ, rương, bẫy trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
 
-### **10. getListChests**
-```java
-List<Obstacle> getListChests()
-```
-- **Mô tả**: Lấy thông tin tất cả `Chess` trên bản đồ.
-- **Tham số**: Không có
-- **Trả về**: 
-  - `List<Obstacle>`: danh sách rương
-
-### **11. getListTraps**
-```java
-List<Obstacle> getListTraps()
-```
-- **Mô tả**: Lấy thông tin tất cả `Trap` trên bản đồ.
-- **Tham số**: Không có
-- **Trả về**: 
-  - `List<Obstacle>`: danh sách bẫy
-
-### **12. getObstaclesByTag**
+### **10. getObstaclesByTag**
 ```java
 List<Obstacle> getObstaclesByTag(String tag)
 ```
@@ -122,7 +106,7 @@ List<Obstacle> getObstaclesByTag(String tag)
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle theo thuộc tính tương ứng
 
-### **13. getListHealingItems**
+### **11. getListHealingItems**
 ```java
 List<HealingItem> getListHealingItems()
 ```
@@ -131,7 +115,7 @@ List<HealingItem> getListHealingItems()
 - **Trả về**: 
   - `List<HealingItem>`: danh sách vật phẩm chữa bệnh
 
-### **14. getListArmors**
+### **12. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
@@ -140,7 +124,7 @@ List<Armor> getListArmors()
 - **Trả về**: 
   - `List<Armor>`: danh sách trang bị
 
-### **15. getListBullets**
+### **13. getListBullets**
 ```java
 List<Bullet> getListBullets()
 ```
@@ -149,7 +133,7 @@ List<Bullet> getListBullets()
 - **Trả về**: 
   - `List<Bullet>`: danh sách đạn 
 
-### **16. getOtherPlayerInfo**
+### **14. getOtherPlayerInfo**
 ```java
 List<Player> getOtherPlayerInfo()
 ```
@@ -158,7 +142,7 @@ List<Player> getOtherPlayerInfo()
 - **Trả về**: 
   - `List<Player>`: danh sách người chơi 
 
-### **17. getCurrentPlayer**
+### **15. getCurrentPlayer**
 ```java
 Player getCurrentPlayer()
 ```
