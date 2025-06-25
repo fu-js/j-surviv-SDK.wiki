@@ -86,3 +86,12 @@ void revokeItem(String itemId)
 - **Mô tả**: Hàm giúp người chơi bỏ đồ ra khỏi túi
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
+
+### **11. getEffects**
+```java
+list<Effect> getEffects()
+```
+- **Mô tả**: Lấy thông tin về danh sách hiệu ứng áp dụng lên người dùng
+- **Tham số**: Không có
+- **Trả về**:
+  - `Inventory`: Danh sách hiệu ứng của người dùng
