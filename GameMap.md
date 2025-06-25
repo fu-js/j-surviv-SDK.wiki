@@ -166,3 +166,12 @@ Player getCurrentPlayer()
 - **Tham số**: Không có
 - **Trả về**: 
   - `Player`: thông tin người chơi 
+
+### **18. getHeroEffect**
+```java
+List<Effect> getHeroEffect()
+```
+- **Mô tả**: Lấy thông tin hiệu ứng đang áp dụng lên người chơi.
+- **Tham số**: Không có
+- **Trả về**: 
+  - `List<Effect>`: danh sách hiệu ứng
