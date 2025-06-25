@@ -54,7 +54,7 @@ public class Main {
     private static final String SERVER_URL = "https://cf25-server.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "";
-    private static final String SECRET_KEY = "**secret-key được BTC cung cấp**";
+    private static final String SECRET_KEY = "*secret-key được BTC cung cấp*";
 
 
     public static void main(String[] args) throws IOException {
@@ -130,7 +130,7 @@ public class Main {
     private static final String SERVER_URL = "https://cf25-server.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "";
-    private static final String SECRET_KEY = "**secret-key được BTC cung cấp**";
+    private static final String SECRET_KEY = "*secret-key được BTC cung cấp*";
 
 
     public static void main(String[] args) throws IOException {
