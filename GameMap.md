@@ -75,7 +75,7 @@ List<Ally> getListAllies()
 ```java
 List<Obstacle> getListObstacles()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle` (vật cản) trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả vật cản trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
@@ -86,7 +86,7 @@ List<Obstacle> getListIndestructibles()
 List<Obstacle> getListChests()
 List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle`(vật cản) theo từng loại gồm không thể phá huỷ, rương, bẫy trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả vật cản theo từng loại tương ứng `indestructible`/ `chest`/ `trap` trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
