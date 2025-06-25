@@ -89,9 +89,9 @@ void revokeItem(String itemId)
 
 ### **11. getEffects**
 ```java
-list<Effect> getEffects()
+List<Effect> getEffects()
 ```
 - **Mô tả**: Lấy thông tin về danh sách hiệu ứng áp dụng lên người dùng
 - **Tham số**: Không có
 - **Trả về**:
-  - `Inventory`: Danh sách hiệu ứng của người dùng
+  - `List<Effect>`: Danh sách hiệu ứng của người dùng
