@@ -11,7 +11,16 @@ GameMap getGameMap()
 - **Tham số**: Không có.
 - **Trả về**: `gameMap` - Thông tin của game.
 
-### **2. move**
+### **2. getInventory**
+```java
+Inventory getInventory()
+```
+- **Mô tả**: Lấy thông tin về danh sách vũ khí của người dùng
+- **Tham số**: Không có
+- **Trả về**:
+  - `Inventory`: Danh sách vũ khí của người dùng
+
+### **3. move**
 ```java
 void move(String move)
 ```
@@ -19,7 +28,7 @@ void move(String move)
 - **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
 - **Trả về**: Không có
 
-### **3. shoot**
+### **4. shoot**
 ```java
 void shoot(String direction)
 ```
@@ -27,7 +36,7 @@ void shoot(String direction)
 - **Tham số**: `direction`: Hướng sẽ bắn
 - **Trả về**: Không có
 
-### **4. attack**
+### **5. attack**
 ```java
 void attack(String direction)
 ```
@@ -35,7 +44,7 @@ void attack(String direction)
 - **Tham số**: `direction`: Hướng đánh
 - **Trả về**: Không có
 
-### **5. throwItem**
+### **6. throwItem**
 ```java
 void throwItem(String direction, int distance)
 ```
@@ -45,7 +54,7 @@ void throwItem(String direction, int distance)
     - `distance`: Khoảng cách ném
 - **Trả về**: Không có
 
-### **6. useSpecial**
+### **7. useSpecial**
 ```java
 void useSpecial(String direction)
 ```
@@ -54,7 +63,7 @@ void useSpecial(String direction)
 - **Trả về**: Không có
 
 
-### **7. pickupItem**
+### **8. pickupItem**
 ```java
 void pickupItem()
 ```
@@ -62,7 +71,7 @@ void pickupItem()
 - **Tham số**: Không có
 - **Trả về**: Không có
 
-### **8. useItem**
+### **9. useItem**
 ```java
 void useItem(String itemId)
 ```
@@ -70,7 +79,7 @@ void useItem(String itemId)
 - **Tham số**: `itemId`: id của item
 - **Trả về**: Không có
 
-### **9. revokeItem**
+### **10. revokeItem**
 ```java
 void revokeItem(String itemId)
 ```
