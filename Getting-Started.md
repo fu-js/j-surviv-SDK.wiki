@@ -114,6 +114,8 @@ private static final String GAME_ID = "189926";
 ```java
 
 
+
+
 import io.socket.emitter.Emitter;
 import jsclub.codefest.sdk.Hero;
 import jsclub.codefest.sdk.algorithm.PathUtils;
@@ -130,7 +132,7 @@ public class Main {
     private static final String SERVER_URL = "https://cf25-server.jsclub.dev";
     private static final String GAME_ID = "";
     private static final String PLAYER_NAME = "";
-    private static final String SECRET_KEY = "*secret-key được BTC cung cấp*";
+    private static final String SECRET_KEY = "*secret-key được BTC cung cấp";
 
 
     public static void main(String[] args) throws IOException {
@@ -165,7 +167,7 @@ class MapUpdateListener implements Emitter.Listener {
 
             List<Node> nodesToAvoid = getNodesToAvoid(gameMap);
 
-            if (gameMap.getHeroInventory().getGun() == null) {
+            if (hero.getInventory().getGun() == null) {
                 handleSearchForGun(gameMap, player, nodesToAvoid);
             }
 
@@ -190,7 +192,7 @@ class MapUpdateListener implements Emitter.Listener {
     }
 
     private List<Node> getNodesToAvoid(GameMap gameMap) {
-        List<Node> nodes = new ArrayList<>(gameMap.getListObstaclesInit());
+        List<Node> nodes = new ArrayList<>(gameMap.getListIndestructibles());
 
         nodes.removeAll(gameMap.getObstaclesByTag("CAN_GO_THROUGH"));
         nodes.addAll(gameMap.getOtherPlayerInfo());
