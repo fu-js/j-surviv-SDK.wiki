@@ -71,20 +71,20 @@ List<Ally> getListAllies()
 - **Trả về**: 
   - `List<Ally>`: danh sách đồng minh
 
-### **8. getListObstaclesInit**
+### **8. getListObstacles**
 ```java
-List<Obstacle> getListObstaclesInit()
+List<Obstacle> getListObstacles()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle` và `Trap` cố định trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Obstacle` trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
 
-### **9. getListObstaclesUpdate**
+### **9. getListIndestructibles**
 ```java
-List<Obstacle> getListObstaclesUpdate()
+List<Obstacle> getListIndestructibles()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Obstacle` không cố định trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả `Obstacle` không thể phá huỷ trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
@@ -102,7 +102,7 @@ List<Obstacle> getListChests()
 ```java
 List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả `Trap` không cố định trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả `Trap` trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách bẫy
@@ -111,7 +111,7 @@ List<Obstacle> getListTraps()
 ```java
 List<Obstacle> getObstaclesByTag(String tag)
 ```
-- **Mô tả**: Lấy thông tin về tất cả Obstacle không cố định trên bản đồ theo mỗi loại thuộc tính của nó.
+- **Mô tả**: Lấy thông tin về tất cả Obstacle trên bản đồ theo mỗi loại thuộc tính của nó.
 - **Tham số**: `tag`:  Thẻ thuộc tính: 
   - `"DESTRUCTIBLE"`
   - `"TRAP"`
@@ -166,12 +166,3 @@ Player getCurrentPlayer()
 - **Tham số**: Không có
 - **Trả về**: 
   - `Player`: thông tin người chơi 
-
-### **18. getHeroEffect**
-```java
-List<Effect> getHeroEffect()
-```
-- **Mô tả**: Lấy thông tin hiệu ứng đang áp dụng lên người chơi.
-- **Tham số**: Không có
-- **Trả về**: 
-  - `List<Effect>`: danh sách hiệu ứng
