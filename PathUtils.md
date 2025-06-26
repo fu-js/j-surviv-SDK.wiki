@@ -35,3 +35,25 @@ boolean checkInsideSafeArea(Node x, int safeZone, int mapSize)
 - **Trả về**:
     + `true`: Nếu node `x` ở trong vùng an toàn.
     + `false`: Nếu node `x` ở ngoài vùng an toàn.
+
+### **3. distance**
+```java
+int distance(Node x, Node y)
+```
+- **Mô tả**: Hàm tính khoảng cách Manhattan giữa 2 node trên bản đồ, dùng để xác định tương đối về khoảng cách phải di chuyển(distance = |x1-x2| + |y1-y2|)
+- **Tham số**:
+    + `x`: vị trí node đầu tiên
+    + `y`: vị trí node thứ hai.
+- **Trả về**:
+    + `int`: Khoảng cách Manhattan giữa 2 node x và y.
+
+### **4. getCenterOfMap**
+```java
+Node getCenterOfMap(int mapSize)
+```
+- **Mô tả**: Hàm trả về vị trí node chứa tọa độ tâm của bản đồ.
+- **Tham số**:
+    + `mapSize`: Kích thước của bản đồ
+- **Trả về**:
+    + `Node`: Node chứa tọa độ tâm của bản đồ.
+
