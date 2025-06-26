@@ -62,7 +62,7 @@ Helmet getHelmet()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **6. getArmor**
+### **7. getArmor**
 ```java
 Armor getArmor()
 ```
