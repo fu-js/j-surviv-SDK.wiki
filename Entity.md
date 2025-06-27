@@ -80,55 +80,49 @@ int getDamage()
 ```
 - **Mô tả**: Lấy ra sát thương của vũ khí lên người chơi khác.
 
-### **3. getRarity**
-```java
-int getRarity()
-```
-- **Mô tả**: Lấy ra độ hiếm của vũ khí.
-
-### **4. getCooldown**
+### **3. getCooldown**
 ```java
 int getCooldown()
 ```
 - **Mô tả**: Lấy ra thời gian hồi giữa mỗi lần sử dụng.
 
-### **5. getUseCounts**
+### **4. getUseCounts**
 ```java
 int getUseCounts()
 ```
 - **Mô tả**: Lấy ra số lần sử dụng tối đa của vũ khí.
 
-### **6. getRange**
+### **5. getRange**
 ```java
 int getRange()
 ```
 - **Mô tả**: Lấy ra phạm vi sử dụng vũ khí.
 
-### **7. getHitPoints**
+### **6. getHitPoints**
 ```java
 int getHitPoins()
 ```
 - **Mô tả**: Lấy ra số điểm nhận được khi vũ khí đánh trúng 1 mục tiêu.
 
-### **8. getExplosionRange**
+### **7. getExplosionRange**
 ```java
 int getExplosionRange()
 ```
 - **Mô tả**: Lấy ra phạm vi nổ của vũ khí (chỉ áp dụng vũ khí ném).
 
-### **9. getAttackRange**
+### **8. getAttackRange**
 ```java
 AttackRange getAttackRange()
 ```
 - **Mô tả**: Lấy ra tầm đánh của vũ khí.
 
-### **10. getBullet**
+### **9. getBullet**
 ```java
 Bullet getBullet()
 ```
 - **Mô tả**: Lấy ra thông tin đạn của vũ khí.
 
-### **11. getEffects**
+### **10. getEffects**
 ```java
 List<Effect> getEffects()
 ```
@@ -213,13 +207,7 @@ int getDuration()
 ```
 - **Mô tả**: Lấy ra thời gian duy trì hiệu lực của vật phẩm.
 
-### **5. getRarity**
-```java
-int getRarity()
-```
-- **Mô tả**: Lấy ra độ hiếm của vật phẩm.
-
-### **6. getEffects**
+### **5. getEffects**
 ```java
 ArrayList<Effect> getEffects()
 ```
