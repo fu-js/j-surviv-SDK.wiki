@@ -46,14 +46,3 @@ int distance(Node x, Node y)
     + `y`: vị trí node thứ hai.
 - **Trả về**:
     + `int`: Khoảng cách Manhattan giữa 2 node x và y.
-
-### **4. getCenterOfMap**
-```java
-Node getCenterOfMap(int mapSize)
-```
-- **Mô tả**: Hàm trả về vị trí node chứa tọa độ tâm của bản đồ.
-- **Tham số**:
-    + `mapSize`: Kích thước của bản đồ
-- **Trả về**:
-    + `Node`: Node chứa tọa độ tâm của bản đồ.
-
