@@ -56,7 +56,7 @@ List<HealingItem> getListHealingItem()
 
 ### **6. getHelmet**
 ```java
-Helmet getHelmet()
+Armor getHelmet()
 ```
 - **Mô tả**: Lấy thông tin trang bị (`helmet`) trong kho đồ.
 - **Tham số**: không có
