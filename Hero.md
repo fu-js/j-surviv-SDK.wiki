@@ -25,7 +25,7 @@ Inventory getInventory()
 void move(String move)
 ```
 - **Mô tả**: Hàm giúp người dùng di chuyển
-- **Tham số**: `move`: Một dãy các chỉ dẫn "lrud..." (left - right - up - down) giúp người dùng di chuyển
+- **Tham số**: `move`: Một dãy các chỉ dẫn `"lrud..."` (left - right - up - down) giúp người dùng di chuyển
 - **Trả về**: Không có
 
 ### **4. shoot**
@@ -33,7 +33,7 @@ void move(String move)
 void shoot(String direction)
 ```
 - **Mô tả**: Hàm giúp người dùng vũ khí tầm xa (gun)
-- **Tham số**: `direction`: Hướng sẽ bắn
+- **Tham số**: `direction`: Hướng sẽ bắn (`"l"`/`"r"`/`"u"`/`"d"`)
 - **Trả về**: Không có
 
 ### **5. attack**
@@ -41,7 +41,7 @@ void shoot(String direction)
 void attack(String direction)
 ```
 - **Mô tả**: Hàm giúp người dùng tấn công cận chiến (melee)
-- **Tham số**: `direction`: Hướng đánh
+- **Tham số**: `direction`: Hướng đánh (`"l"`/`"r"`/`"u"`/`"d"`)
 - **Trả về**: Không có
 
 ### **6. throwItem**
@@ -50,7 +50,7 @@ void throwItem(String direction, int distance)
 ```
 - **Mô tả**: Hàm giúp người chơi ném vũ khí dạng ném (throwable)
 - **Tham số**: 
-    - `direction`: Ném theo hướng
+    - `direction`: Hướng ném vũ khí (`"l"`/`"r"`/`"u"`/`"d"`)
     - `distance`: Khoảng cách ném
 - **Trả về**: Không có
 
@@ -59,7 +59,7 @@ void throwItem(String direction, int distance)
 void useSpecial(String direction)
 ```
 - **Mô tả**: Hàm giúp người chơi dùng vũ khí dạng đặc biệt (special)
-- **Tham số**: `direction`: Ném theo hướng
+- **Tham số**: `direction`: Hướng dùng vũ khí (`"l"`/`"r"`/`"u"`/`"d"`)
 - **Trả về**: Không có
 
 
