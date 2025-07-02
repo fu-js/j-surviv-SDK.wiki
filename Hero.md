@@ -46,12 +46,11 @@ void attack(String direction)
 
 ### **6. throwItem**
 ```java
-void throwItem(String direction, int distance)
+void throwItem(String direction)
 ```
 - **Mô tả**: Hàm giúp người chơi ném vũ khí dạng ném (throwable)
 - **Tham số**: 
     - `direction`: Hướng ném vũ khí (`"l"`/`"r"`/`"u"`/`"d"`)
-    - `distance`: Khoảng cách ném
 - **Trả về**: Không có
 
 ### **7. useSpecial**
