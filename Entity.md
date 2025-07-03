@@ -25,11 +25,11 @@ Weapon getSpecial()
 ```
 - **Mô tả**: Lấy thông tin vũ khí đặc biệt trong kho đồ.
 
-### **5. getListHealingItem**
+### **5. getListSupportItem**
 ```java
-List<HealingItem> getListHealingItem()
+List<SupportItem> getListSupportItem()
 ```
-- **Mô tả**: Lấy danh sách thông tin vật phẩm trị thương trong kho đồ.
+- **Mô tả**: Lấy danh sách thông tin vật phẩm hỗ trợ trong kho đồ.
 
 ### **6. getArmor**
 ```java
@@ -68,17 +68,17 @@ int getY()
 # **Weapon**
 **Mô tả**: Thông tin vũ khí, có 4 loại vũ khí là `gun`, `melee`, `throwable`, `special`
 
-### **1. getPoint**
+### **1. getPickupPoints**
 ```java
 int getPickupPoints()
 ```
 - **Mô tả**: Lấy ra điểm số nhận được khi nhặt vũ khí.
 
-### **2. getDamage**
+### **2. getHitPoints**
 ```java
-int getDamage()
+int getHitPoins()
 ```
-- **Mô tả**: Lấy ra sát thương của vũ khí lên người chơi khác.
+- **Mô tả**: Lấy ra số điểm nhận được khi vũ khí đánh trúng 1 mục tiêu.
 
 ### **3. getCooldown**
 ```java
@@ -86,47 +86,37 @@ int getCooldown()
 ```
 - **Mô tả**: Lấy ra thời gian hồi giữa mỗi lần sử dụng.
 
-### **4. getUseCounts**
+### **4. getDamage**
 ```java
-int getUseCounts()
+int getDamage()
 ```
-- **Mô tả**: Lấy ra số lần sử dụng tối đa của vũ khí.
+- **Mô tả**: Lấy ra sát thương của vũ khí lên người chơi khác.
 
 ### **5. getRange**
 ```java
-int getRange()
+int[] getRange()
 ```
-- **Mô tả**: Lấy ra phạm vi sử dụng vũ khí.
+- **Mô tả**: Lấy ra một mảng 2 phần tử mô tả phạm vi sử dụng vũ khí. Có dạng {a, b}.
+- **Ví dụ**: range {3, 1}.
+![image](https://github.com/user-attachments/assets/8297cd2d-e0cb-4523-81f8-c6056957b1e5)
 
-### **6. getHitPoints**
+### **6. getExplodeRange**
 ```java
-int getHitPoins()
-```
-- **Mô tả**: Lấy ra số điểm nhận được khi vũ khí đánh trúng 1 mục tiêu.
-
-### **7. getExplosionRange**
-```java
-int getExplosionRange()
+int getExplodeRange()
 ```
 - **Mô tả**: Lấy ra phạm vi nổ của vũ khí (chỉ áp dụng vũ khí ném).
 
-### **8. getAttackRange**
+### **7. getSpeed**
 ```java
-AttackRange getAttackRange()
+int getSpeed()
 ```
-- **Mô tả**: Lấy ra tầm đánh của vũ khí.
+- **Mô tả**: Lấy ra tốc độ đạn(cell/s). (áp dụng với súng, vũ khí ném, vũ khí đặc biệt)
 
-### **9. getBullet**
+### **8. getUseCount**
 ```java
-Bullet getBullet()
+int getUseCount()
 ```
-- **Mô tả**: Lấy ra thông tin đạn của vũ khí.
-
-### **10. getEffects**
-```java
-List<Effect> getEffects()
-```
-- **Mô tả**: Lấy ra danh sách effects mà vũ khí có thể gây ra.
+- **Mô tả**: Lấy ra số lần sử dụng tối đa của vũ khí.
 
 # **Player**
 **Mô tả**: Thông tin người chơi.
@@ -157,17 +147,11 @@ int getDamage()
 - **Mô tả**: Lấy ra sát thương của kẻ thù.
 
 # Ally
-### **1. getHp**
+### **1. getHealingHP**
 ```java
-int getHp()
+int getHealingHP()
 ```
 - **Mô tả**: Lấy ra lượng HP hồi phục cho Hero của đồng minh.
-
-### **2. getCooldown**
-```java
-int getCooldown()
-```
-- **Mô tả**: Lấy ra thời gian hồi giữa mỗi lần hồi phục của đồng minh.
 
 # Armor
 ### **1. getHealthPoint**
@@ -182,7 +166,7 @@ int getDamageReduce()
 ```
 - **Mô tả**: Lấy ra phần trăm giảm sát thương của trang bị.
 
-# HealingItem
+# SupportItem
 ### **1. getHealingHP**
 ```java
 int getHealingHP()
@@ -200,15 +184,3 @@ double getUsageTime()
 int getPoint()
 ```
 - **Mô tả**: Lấy ra số điểm nhận được khi sử dụng vật phẩm.
-
-### **4. getDuration**
-```java
-int getDuration()
-```
-- **Mô tả**: Lấy ra thời gian duy trì hiệu lực của vật phẩm.
-
-### **5. getEffects**
-```java
-ArrayList<Effect> getEffects()
-```
-- **Mô tả**: Lấy ra dang sách mảng các hiệu ứng Hero nhận khi sử dụng vật phẩm.
