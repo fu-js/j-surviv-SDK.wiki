@@ -148,3 +148,9 @@ Player getCurrentPlayer()
 - **Tham số**: Không có
 - **Trả về**: 
   - `Player`: thông tin người chơi 
+
+### **16. getStepNumber**
+```java
+int getStepNumber()
+```
+- **Mô tả**: Lấy ra step hiện tại của trò chơi(tính từ khi bắt đầu game).
