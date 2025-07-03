@@ -80,13 +80,11 @@ List<Obstacle> getListObstacles()
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
 
-### **9. getListIndestructibles/ getListChests/ getListTraps**
+### **9. getListIndestructibles**
 ```java
 List<Obstacle> getListIndestructibles()
-List<Obstacle> getListChests()
-List<Obstacle> getListTraps()
 ```
-- **Mô tả**: Lấy thông tin tất cả vật cản theo từng loại tương ứng `Indestructible`/ `Chest`/ `Trap` trên bản đồ
+- **Mô tả**: Lấy thông tin tất cả vật cản theo loại `Indestructible` trên bản đồ
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Obstacle>`: danh sách obstacle
@@ -104,22 +102,22 @@ List<Obstacle> getObstaclesByTag(String tag)
   - `"PULLABLE_ROPE"`
   - `"HERO_HIT_BY_BAT_WILL_BE_STUNNED"`.
 - **Trả về**: 
-  - `List<Obstacle>`: danh sách obstacle theo thuộc tính tương ứng
+  - `List<Obstacle>`: danh sách obstacle theo thuộc tính tương ứng.
 
-### **11. getListHealingItems**
+### **11. getListSupportItems**
 ```java
-List<HealingItem> getListHealingItems()
+List<SupportItem> getListSupportItems()
 ```
-- **Mô tả**: Lấy thông tin tất cả vật phẩm chữa bệnh trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả vật phẩm hỗ trợ trên bản đồ.
 - **Tham số**: Không có
 - **Trả về**: 
-  - `List<HealingItem>`: danh sách vật phẩm chữa bệnh
+  - `List<SupportItem>`: danh sách vật phẩm hỗ trợ.
 
 ### **12. getListArmors**
 ```java
 List<Armor> getListArmors()
 ```
-- **Mô tả**: Lấy thông tin tất cả trang bị trên bản đồ.
+- **Mô tả**: Lấy thông tin tất cả trang bị trên bản đồ (cả `armor` và `helmet`).
 - **Tham số**: Không có
 - **Trả về**: 
   - `List<Armor>`: danh sách trang bị
