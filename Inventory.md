@@ -16,13 +16,15 @@ Inventory(List<ItemData> items)
 - **Tham số**: `items` – danh sách các vật phẩm kiểu `ItemData`
 - **Trả về**: không có
 
-### **2. getGun / getMelee**
+### **2. getGun**
 ```java
 Weapon getGun()
 ```
 - **Mô tả**: Lấy thông tin vũ khí súng hiện tại của người chơi.
 - **Tham số**: không có
 - **Trả về**: không có
+
+### **3. getGun**
 ```java
 Weapon getMelee()
 ```
@@ -30,7 +32,7 @@ Weapon getMelee()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **3. getThrowable**
+### **4. getThrowable**
 ```java
 Weapon getThrowable()
 ```
@@ -38,7 +40,7 @@ Weapon getThrowable()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **4. getSpecial**
+### **5. getSpecial**
 ```java
 Weapon getSpecial()
 ```
@@ -46,26 +48,26 @@ Weapon getSpecial()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **5. getListHealingItem**
+### **6. getListSupportItem**
 ```java
-List<HealingItem> getListHealingItem()
+List<SupportItem> getListSupportItem()
 ```
 - **Mô tả**: Lấy danh sách thông tin vật phẩm trị thương `healingItem` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **6. getHelmet**
+### **7. getHelmet**
 ```java
 Armor getHelmet()
 ```
-- **Mô tả**: Lấy thông tin trang bị (`helmet`) trong kho đồ.
+- **Mô tả**: Lấy thông tin trang bị `helmet` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **7. getArmor**
+### **8. getArmor**
 ```java
 Armor getArmor()
 ```
-- **Mô tả**: Lấy thông tin trang bị (`armor`) trong kho đồ.
+- **Mô tả**: Lấy thông tin trang bị `armor` trong kho đồ.
 - **Tham số**: không có
 - **Trả về**: không có
