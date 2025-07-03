@@ -24,7 +24,7 @@ Weapon getGun()
 - **Tham số**: không có
 - **Trả về**: không có
 
-### **3. getGun**
+### **3. getMelee**
 ```java
 Weapon getMelee()
 ```
