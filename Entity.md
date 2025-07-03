@@ -82,7 +82,7 @@ int getHitPoins()
 
 ### **3. getCooldown**
 ```java
-int getCooldown()
+double getCooldown()
 ```
 - **Mô tả**: Lấy ra thời gian hồi giữa mỗi lần sử dụng.
 
@@ -117,6 +117,31 @@ int getSpeed()
 int getUseCount()
 ```
 - **Mô tả**: Lấy ra số lần sử dụng tối đa của vũ khí.
+
+# **Bullet**
+### **1. getDamage**
+```java
+float getDamage()
+```
+- **Mô tả**: Lấy ra sát thương của đạn.
+
+### **2. getSpeed**
+```java
+int getSpeed()
+```
+- **Mô tả**: Lấy ra tốc độ đạn bắn (cell/step).
+
+### **3. getDestinationX**
+```java
+int getDestinationX()
+```
+- **Mô tả**: Lấy ra tọa độ x ước tính mà đạn sẽ biến mất.
+
+### **4. getDestinationY**
+```java
+int getDestinationY()
+```
+- **Mô tả**: Lấy ra tọa độ y ước tính mà đạn sẽ biến mất.
 
 # **Player**
 **Mô tả**: Thông tin người chơi.
@@ -156,7 +181,7 @@ int getHealingHP()
 # Armor
 ### **1. getHealthPoint**
 ```java
-int getHealthPoint()
+double getHealthPoint()
 ```
 - **Mô tả**: Lấy ra số HP của trang bị.
 
@@ -184,3 +209,41 @@ double getUsageTime()
 int getPoint()
 ```
 - **Mô tả**: Lấy ra số điểm nhận được khi sử dụng vật phẩm.
+
+# Obstacle
+### **1. getHp**
+```java
+int getHp()
+```
+- **Mô tả**: Lấy ra máu ban đầu của vật cản.
+
+### **2. getCurrentHp**
+```java
+int getCurrentHp()
+```
+- **Mô tả**: Lấy ra máu hiện tại của vật cản.
+
+### **3. getTags**
+```java
+List<ObstacleTag> getTags()
+```
+- **Mô tả**: Lấy ra danh sách các thẻ thuộc tính của Obstacle(chi tiết các thẻ thuộc tính xem ở hàm `getObstaclesByTag` trong gameMap).
+
+# Effect
+### **1. getDuration**
+```java
+int getDuration()
+```
+- **Mô tả**: Lấy ra thời gian hiệu lực của Effect.
+
+### **2. getAffectedAt**
+```java
+int getAffectedAt()
+```
+- **Mô tả**: Lấy ra step mà effect được áp dụng.
+
+### **3. getEstimatedEndAt**
+```java
+int getEstimatedEndAt()
+```
+- **Mô tả**: Lấy ra step mà effect được xóa bỏ.
