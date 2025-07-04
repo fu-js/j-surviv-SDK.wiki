@@ -13,7 +13,7 @@ String getShortestPath(GameMap gameMap, List<Node> restrictedNodes, Node current
     + `restrictedNodes`: Danh sách những node mà người dùng cần truyền vào để giúp bot né. (Bình xăng, trap...)
     + `current`: Vị trí hiện tại của người dùng
     + `target`: Vị trí của người dùng muốn đến
-    + `skipDarkArea`: Nếu truyền vào false, bot sẽ không đi ra khỏi bo, và ngược lại.
+    + `skipDarkArea`: Nếu truyền vào true, bot sẽ không đi ra khỏi bo, và ngược lại.
 - **Trả về**: 
     + `String`: Một dãy các chỉ dẫn liên tiếp để đi từ vị trí `current` đến vị trí `target`
     + Nếu người dùng hiện tại ở vị trí (x, y), sẽ có 4 hướng:
